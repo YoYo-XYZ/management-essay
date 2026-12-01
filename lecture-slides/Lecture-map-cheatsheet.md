@@ -33,7 +33,7 @@
 - **Moral management.** An immoral manager knowingly violates standards. An amoral manager overlooks ethics. A moral manager uses ethical principles to decide. Watch for excuses such as “everyone does it,” “it helps the firm,” “no one will find out,” and “the firm will protect me.”
 - **Kohlberg.** People at the **pre-conventional** level respond to rewards and penalties, so make consequences clear. At the **conventional** level they seek approval and follow rules, so reinforce professional norms. At the **post-conventional** level they reason from rights and principles, so protect principled dissent.
 - **Whistleblowing** is reporting misconduct. Offer a confidential, independent channel and protect reporters from retaliation.
-- **Barriers to reporting.** Hierarchy makes bypassing a boss risky. Group loyalty pressures people to stay silent. Mixed signals about safety and cost obscure priorities.
+- **Barriers to reporting.** Hierarchy makes bypassing a boss risky. Group loyalty pressures people to stay silent. Mixed signals about safety and cost make priorities unclear.
 - **Maintain standards.** Practise dilemmas in training, model good judgment, set clear rules, and investigate and follow up on reports. This protects people, trust and reputation and reduces regulatory risk.
 - **Common dilemmas** include biased hiring, sexual harassment, conflicts of interest, unsafe products and misuse of assets. Responses depend on moral development, the seriousness of the issue, company culture and outside pressures.
 - **CSR views.** The classical view seeks profits within the law. The socioeconomic view also recognizes duties to society. Shared value pursues business and social gains together. Weigh trust and lower risk against the costs.
@@ -51,18 +51,18 @@
 
 # Chapter 9 Control Processes & Systems
 
-- **Control cycle.** Set input or output standards, measure actual performance, compare it with the target and correct significant gaps. Focusing on material gaps is **management by exception**.
+- **Control cycle.** Set input or output standards, measure actual performance, compare it with the target and correct significant gaps. Focusing on important gaps is **management by exception**.
 - **Feedforward** checks inputs before work (inspect incoming parts). **Concurrent control** catches problems during work (monitor the line). **Feedback control** reviews finished results for next time. **Self-control** relies on staff's own judgment.
 - **Balanced Scorecard.** Set and review measures for finance (margin), customers (satisfaction), internal processes (defects or cycle time) and learning (skills). Include a target for each measure.
 
 # Chapter 10 Strategic Management
 
 - **Process.** Assess mission, values, objectives and the environment. Select a strategy, put people and resources behind it, then measure results and adapt.
-- **Mission** states whom the firm serves, what it offers and why. Screen options against it.
-- **SWOT** separates internal strengths and weaknesses from external opportunities and threats. Use a strength to exploit an opening or reduce a threat.
+- **Mission** states whom the firm serves, what it offers and why. Check which options fit.
+- **SWOT** separates internal strengths and weaknesses from external opportunities and threats. Use a strength to act on an opportunity or reduce a threat.
 - **Levels.** Corporate strategy chooses markets, business strategy decides how to compete, and functional strategy determines how departments support it.
 - **Porter strategies.** Win on lower cost or distinctive value. Cost leadership and differentiation target a broad market. A focus strategy applies either approach to one niche.
-- **Five Forces.** Profits are squeezed when rivalry is intense, entry is easy, substitutes are viable, suppliers have few rivals, or large buyers can switch easily. Identify the strongest pressure and explain how it affects margins.
+- **Five Forces.** Profits are squeezed when rivalry is intense, entry is easy, good substitutes exist, suppliers have few rivals, or large buyers can switch easily. Identify the strongest pressure and explain how it affects margins.
 - **BCG.** Compare market growth and relative share, in that order. Invest in stars (high, high). Keep cash cows (low, high) stable and use their cash to fund growth. Invest selectively in question marks (high, low) or exit. Retrench or sell dogs (low, low).
 - **Global strategies.** Globalization standardizes across countries. Multidomestic strategy adapts to each market. A transnational strategy combines global efficiency with local responsiveness.
 
@@ -70,24 +70,24 @@
 
 - **Functional.** Group people by specialty when work is stable and units can work mostly independently. Sharing staff and tools lowers costs and develops expertise and career paths. Departments can pursue their own goals, slow handoffs and leave nobody responsible for the whole result.
 - **Divisional.** Group by product, region, customer or process when outputs or markets differ. Each division coordinates its own work, responds locally and owns its results. Divisions may duplicate costs and specialists, follow different standards or compete for resources.
-- **Matrix.** Staff report to both a department manager and a project or division manager. Use it when several projects share scarce specialists. It improves coordination and client response, lets managers move staff as needed and gives each project an owner. Two bosses can disagree over priorities or staffing and create extra reporting.
-- **Horizontal matrix setup.** Put staff from different functions on a team with a project lead and shared client targets. Agree who decides priorities and staffing, how work is handed off, and where unresolved disputes go. Review performance against the shared targets, so departments have a reason to cooperate.
+- **Matrix.** Staff report to both a department manager and a project or division manager. Use it when several projects share the same few specialists. It improves coordination and client response, lets managers move staff as needed and gives each project an owner. Two bosses can disagree over priorities or staffing and create extra reporting.
+- **Horizontal matrix setup.** Put staff from different functions on a team with a project lead and shared client targets. Agree who decides priorities and staffing, how work is handed off, and where to take disputes. Review performance against the shared targets, so departments have a reason to cooperate.
 - **Mechanistic** design fits routine work in stable conditions. It uses specialized jobs, rules, a clear hierarchy and decisions from the top. **Organic** design fits uncertain work that needs innovation. It gives teams flexible roles, fewer rules and local authority. Judge each unit on its own work. Use standard procedures on a stable production line and give a research team room to experiment.
-- **Six design elements.** Specialization divides tasks. Departmentalization groups jobs. Chain of command shows who reports to whom. Span of control counts direct reports. Centralization locates decision authority. Formalization sets written rules.
+- **Six design elements.** Specialization divides tasks. Departmentalization groups jobs. Chain of command shows who reports to whom. Span of control counts direct reports. Centralization sets who can make decisions. Formalization sets written rules.
 - **Delegation.** Assign a result, give enough authority and resources to achieve it, and agree how to review it. Fewer layers widen managers' spans of control. Decentralizing lets local staff decide faster within shared rules.
-- **Network or virtual structure.** A core firm coordinates external partners using technology. It needs less capital and can change capacity or access specialists. It depends on partners and has less control over quality and handoffs.
+- **Network or virtual structure.** A core firm coordinates external partners using technology. It needs less capital and can change capacity or bring in specialists. It depends on partners and has less control over quality and handoffs.
 
 # Chapter 12 Culture & Change
 
-- **Resistance causes.** People may fear losing expertise, status, control or their jobs. Poor timing, overload or lack of training can erode confidence. Concerns about quality or privacy can be valid. For example, an audit tool can threaten professional judgment and raise separate concerns about client data. Give distinct evidence for each cause. Check whether a reported risk points to a real flaw in the proposed change.
-- **Four checks.** Do staff see a clear **benefit**? Does it fit values and workflows (**compatibility**)? Is it easy to understand and use (**simplicity**)? Can they try it in a pilot and give feedback (**trialability**)? A pilot tests whether the tool improves work before wider rollout.
+- **Resistance causes.** People may fear losing expertise, status, control or their jobs. Poor timing, overload or lack of training can lower confidence. Concerns about quality or privacy can be valid. For example, an audit tool can threaten professional judgment and raise separate concerns about client data. Give distinct evidence for each cause. Check whether a reported risk points to a real flaw in the proposed change.
+- **Four checks.** Do staff see a clear **benefit**? Does it fit values and workflows (**compatibility**)? Is it easy to understand and use (**simplicity**)? Can they try it in a pilot and give feedback (**trialability**)? A pilot tests whether the tool improves work before wider use.
 - **Six responses**
   - **Education and communication** address confusion. Explain why the change is needed and demonstrate it.
   - **Participation and involvement** give affected staff a say in design and testing.
   - **Facilitation and support** help anxious staff through training, coaching, counselling or more time.
   - **Negotiation and agreement** trade concessions or incentives for support.
-  - **Manipulation and co-optation** selectively frame information or give influential resisters key roles to win support.
-  - **Explicit or implicit coercion** mandates change with stated or implied consequences.
+  - **Manipulation and co-optation** share only some facts or give influential resisters key roles to win support.
+  - **Explicit or implicit coercion** requires change by stating or hinting at penalties.
 - **Change strategies.** Force-coercion uses authority, rewards or penalties for fast compliance that may fade. Rational persuasion uses evidence to win agreement. Shared power involves staff in shaping change, which takes time and builds commitment.
 
 # Chapter 14 Leadership & Development
@@ -96,7 +96,7 @@
 - **Classic styles.** Autocratic leaders decide alone. Democratic leaders involve staff. Human-relations leaders prioritize people. Laissez-faire leaders give little direction or support.
 - **Hersey-Blanchard.** Assess ability and willingness for the specific task. Use **telling** when workers lack both. Use **selling** to explain and encourage willing staff who lack skill. Use **participating** with capable but hesitant staff, and **delegating** when they are capable and willing.
 - **House path-goal.** Remove what blocks good work. Be **directive** when tasks are unclear, **supportive** under stress or low confidence, **achievement-oriented** when the task lacks challenge, and **participative** when staff have expertise or need a say.
-- **Vroom-Jago.** Ask who has the information, whose acceptance matters, and how much time is available. In an **authority decision**, the leader decides alone or after collecting facts. Use it when the leader has enough information and a quick decision is likely to be accepted. In **consultation**, staff advise and the leader decides. Use a **group decision** when expertise is shared, buy-in is vital and time allows.
+- **Vroom-Jago.** Ask who has the information, whose acceptance matters, and how much time is available. In an **authority decision**, the leader decides alone or after collecting facts. Use it when the leader has enough information and a quick decision is likely to be accepted. In **consultation**, staff advise and the leader decides. Use a **group decision** when expertise is shared, staff support is essential and time allows.
 - **Fiedler.** A least-preferred co-worker (LPC) score ≤64 indicates a task focus and ≥73 a relationship focus. Assess trust, how structured the task is, and the leader's formal power. **High control** needs good relations plus either a structured task or strong power. **Low control** means poor relations and an unstructured task. Task-focused leaders suit high or low control. Relationship-focused leaders suit the middle.
 
 # Chapter 16 Motivation Theory & Practice
@@ -120,12 +120,12 @@
   - **Team size.** Keep the core small enough to coordinate. Consult specialists when needed.
 - For each input, cite a case problem, its effect on teamwork and a specific fix.
 - **Process gains.** A team achieves synergy when sharing expertise and coordinating produces better results than members could achieve alone.
-- **Process losses.** People may put in less effort when individual contributions are hidden (**social loafing**). Give each task an owner and track contributions. Share data and agree on handoffs to break **silos**. Clarify roles and discuss evidence to manage **conflict**. Invite dissent to avoid **groupthink**.
+- **Process losses.** People may put in less effort when individual contributions are hidden (**social loafing**). Give each task an owner and track contributions. Share data and agree on handoffs to break **silos**. Clarify roles and discuss evidence to manage **conflict**. Ask for objections to avoid **groupthink**.
 - **Outcomes.** Measure **task performance** against a baseline and target, such as defect rate or completion time. Ask members about workload, participation and support to assess **satisfaction**. For **future viability**, check if members can and want to work together again.
 - **Team stages.** In forming, people get oriented. In storming, they disagree about roles or work. In norming, they agree on ways of working. In performing, they deliver. Temporary teams then adjourn. New members can restart storming.
 - **Norms and cohesion.** Norms are shared expectations about how people work. Cohesion is how strongly members feel attached to the team. A close team reinforces its habits, so cohesion can worsen performance if standards are low. Set standards together, model them, recruit and train to match, and give feedback.
 - **Virtual teams.** Use a shared platform and train people on it. Set time-zone and channel norms. Clarify roles, share agendas, build informal contact and make room for quieter members.
 - **Distributed leadership.** Any member can lead. **Task roles** move work forward by starting a discussion or summarizing decisions. **Maintenance roles** keep the team working well by encouraging participation or resolving tension.
-- **Groupthink** occurs when pressure to agree suppresses criticism. Look for self-censorship, assumed unanimity and pressure on dissenters.
+- **Groupthink** occurs when pressure to agree silences criticism. Look for self-censorship, assumed unanimity and pressure on dissenters.
 - **Nominal group technique.** Members write ideas silently, share in turn, clarify and rank or vote independently. This reduces pressure to conform.
 - **Communication networks.** In routine work, **centralized** networks route messages through a hub. For complex work, **decentralized** networks let members talk directly. **Restricted** networks limit who can contact whom.
