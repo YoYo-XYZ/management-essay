@@ -2,40 +2,22 @@
 
 # Chapter 1 Management Today
 
-- **Ethics**
-    - **ethics** are moral standards that guide behaviour.
-
 - **Diversity**
-    - **workforce diversity** refers to differences among the people who work in an organization.
-    - **prejudice** is a negative attitude toward someone based on their group membership.
-    - **discrimination** occurs when a person is treated unfairly because of such characteristics.
-    - The **glass ceiling effect** is an invisible barrier that limits advancement for some groups.
-
-- **Organizations as Systems**
-    - **open systems** interact with their environment by obtaining resources, transforming them into outputs and receiving feedback.
+    - **Workforce diversity** means differences among employees. **Prejudice** is a group-based attitude. **Discrimination** is group-based unfair treatment. **Glass ceiling effect** is an invisible barrier to advancement.
 
 - **Organizational Performance**
-    - **productivity** measures the quantity and quality of outputs compared with the resources used.
-    - **Performance effectiveness** is achieving a goal or completing a task.
-    - **Performance efficiency** is using resources well while achieving results.
+    - **Productivity** compares output quantity/quality with resource use. **Effectiveness** means meeting goals. **Efficiency** means using resources well.
 
 - **Functions of Management**
-    - **Planning** sets objectives and decides how to achieve them.
-    - **organizing** arranges people and resources to carry out the plan.
-    - **Leading** inspires and influences people to work toward objectives.
-    - **controlling** measures performance and takes action when results differ from objectives.
+    - **Plan** objectives and actions. **Organize** people and resources. **Lead** people toward goals. **Control** by measuring results and correcting deviations.
 
 - **Managerial Roles and Activities**
     - Managers perform interpersonal, informational and decision-making roles as they work with people, handle information and address problems.
     - ![Figure 1.7](images/figure-1-7.png)
 
 - **Management Skills**
-    - A **skill** is an ability to use knowledge effectively in performing a task.
     - **Katz’s three skills** — technical (methods and expertise), human (working with people), conceptual (seeing how the organization fits together). Technical skills matter most near the front line, conceptual skills at the top, and human skills at every level.
     - ![Figure 1.8](images/figure-1-8.png)
-
-- **Technical Skills**
-    - Technical skills are the ability to apply specialized knowledge and methods to a particular task.
 
 - **Human and Interpersonal Skills**
     - **emotional intelligence** is the ability to understand and manage emotions in yourself and in relationships with others.
@@ -49,13 +31,10 @@
     - **scientific management** uses systematic study to find more efficient ways of doing work.
 
 - **Bureaucratic Organization**
-    - **bureaucracy** is an organization based on a clear division of labour, a hierarchy of authority and formal rules.
-    - **Weber** — division of labour, hierarchy, formal rules, impersonality and merit-based appointment/promotion. Consistency and predictability improve routine work · rigid rules can slow adaptation.
+    - **Weber** · division of labour, authority hierarchy, formal rules, impersonality, merit-based appointment/promotion. Predictable in routine work, rigid when adapting.
 
 - **Maslow’s Theory of Human Needs**
-    - A **need** is a physiological or psychological requirement that a person seeks to satisfy.
-    - The **deficit principle** says a satisfied need no longer motivates behaviour.
-    - The **progression principle** says a higher-level need becomes important as lower-level needs are satisfied.
+    - A **need** is a physiological or psychological requirement. See Ch. 16 for the hierarchy and its two principles.
 
 - **McGregor’s Theory X and Theory Y**
     - **Theory X** assumes that people dislike work and need close direction and control.
@@ -67,16 +46,13 @@
     - **analytics** is the systematic analysis of data to solve problems and support informed decisions.
 
 - **Organizations as Systems**
-    - A **system** is a collection of connected parts working together for a purpose.
-    - **subsystems** are smaller parts of a larger system.
-    - **open systems** interact with their environment by exchanging resources and information.
+    - **System** · linked parts with a shared purpose. **Subsystems** · smaller systems within it. **Open systems** exchange resources and information with their environment.
 
 - **Contingency Thinking**
     - **contingency thinking** holds that the best management approach depends on the situation.
 
 - **Quality Management**
-    - **total quality management** makes quality a central concern throughout an organization.
-    - **continuous improvement** involves ongoing efforts to improve work processes and results.
+    - **Total quality management** makes quality organization-wide. **Continuous improvement** keeps improving processes and results.
 
 - **Evidence-Based Management**
     - **evidence-based management** uses the best available evidence to inform management decisions.
@@ -87,14 +63,9 @@
     - **values** are beliefs about what is important and desirable.
 
 - **Alternative Views of Ethics**
-    - The **utilitarian view** judges actions by their consequences for the greatest number.
-    - The **individualism view** favours actions that advance long-term individual interests.
-    - The **moral rights view** assesses actions by whether they respect fundamental rights.
-    - The **justice view** asks whether people are treated fairly.
-    - **Procedural justice** concerns the fairness of decision processes.
-    - **Distributive justice** concerns the fairness of outcomes.
-    - **Interactional justice** concerns respectful and fair interpersonal treatment.
-    - **Commutative justice** concerns fairness in exchanges and transactions.
+    - **Utilitarian** · greatest good for the greatest number. **Individualism** · long-term self-interest.
+    - **Moral rights** · respect basic rights. **Justice** · fair treatment.
+    - **Justice types** · procedural (process), distributive (outcomes), interactional (interpersonal conduct), commutative (exchanges).
     - ![Figure 3.1](images/figure-3-1.png)
 
 - **Cultural Issues in Ethical Behaviour**
@@ -118,10 +89,7 @@
     - People may rationalize unethical behaviour by claiming it is acceptable, helps the organization, will not be discovered or will be protected by others.
 
 - **Moral Management**
-    - **Immoral managers** knowingly act against ethical principles.
-    - **Amoral managers** do not give ethical implications sufficient consideration.
-    - **Moral managers** deliberately apply ethical principles in their decisions.
-    - ![Figure 3.6](images/figure-3-6.png)
+    - **Immoral** managers knowingly breach ethics. **Amoral** managers give ethics insufficient thought. **Moral** managers deliberately apply ethical principles.
 
 - **Ethics Training**
     - **Ethics training** helps people recognize ethical issues and respond to them in their work.
@@ -135,19 +103,13 @@
     - **Safeguards** — confidential reporting, an independent escalation route, credible anti-retaliation protection, and timely follow-up.
 
 - **Stakeholder Management**
-    - **Stakeholder power** is a stakeholder’s ability to influence the organization.
-    - **Demand legitimacy** concerns whether a stakeholder’s claim is viewed as appropriate.
-    - **Issue urgency** concerns how pressing a stakeholder’s claim is.
-    - **Primary stakeholders** — employees, customers, suppliers and owners/investors.
-    - **Why engage** — detect risks and trade-offs early, clarify expectations and agree practical improvements with affected groups.
+    - **Power** (influence), **legitimacy** (validity of claim), **urgency** (time pressure). Primary stakeholders include employees, customers, suppliers and owners.
+    - Engage to identify risks and trade-offs, clarify expectations and agree improvements.
 
 - **Social Responsibility, Sustainability, and the Triple Bottom Line**
-    - **corporate social responsibility** is an organization’s obligation to consider the interests of its stakeholders and society.
-    - **stewardship** means taking responsibility for protecting stakeholder interests.
-    - **Sustainability** means meeting present needs while supporting the well-being of future generations.
-    - The **triple bottom line** assesses social and environmental results as well as financial results.
-    - The **3 Ps of organizational performance** are people, planet and profit.
-    - **ESG** — environmental = emissions and resource use · social = labour, health and safety, supply-chain practices · governance = oversight, accountability and anti-corruption.
+    - **CSR** is the duty to consider stakeholder and societal interests. **Stewardship** protects stakeholder interests. **Sustainability** meets present needs while protecting future generations.
+    - **Triple bottom line** · people (social), planet (environmental), profit (financial).
+    - **ESG** · environmental (emissions/resources), social (labour, safety, suppliers), governance (oversight, accountability, anti-corruption).
 
 - **Perspectives on Corporate Social Responsibility**
     - The **classical view of CSR** emphasizes maximizing profits within the law.
@@ -157,11 +119,7 @@
     - **Case for CSR** — trust, risk reduction, stronger stakeholder relationships and shared value. **Case against** — costs, competing priorities and questions about managers’ remit.
 
 - **Evaluating Corporate Social Performance**
-    - **social responsibility audits** assess an organization’s social performance.
-    - An **obstructionist strategy** resists social responsibility.
-    - A **defensive strategy** does the minimum required by law.
-    - An **accommodative strategy** accepts social responsibilities and responds to expectations.
-    - A **proactive strategy** anticipates social concerns and acts on them.
+    - **Social responsibility audits** assess social performance. **Obstructionist** resists responsibility. **Defensive** meets legal minimum. **Accommodative** responds to expectations. **Proactive** anticipates and acts.
     - ![Figure 3.8](images/figure-3-8.png)
 
 - **Corporate Governance**
@@ -170,20 +128,12 @@
 
 # Chapter 8 Planning Processes and Techniques
 
-- **Importance of Planning**
-    - Planning sets a direction and helps managers decide how to use resources to achieve desired results.
-
 - **The Planning Process**
-    - **objectives** are specific results that people or organizations aim to achieve.
-    - A **plan** sets out the actions needed to reach an objective.
-    - **Planning cycle** — set objectives → assess current position → forecast conditions → compare alternatives and choose a plan → implement and evaluate.
+    - **Objectives** specify results. A **plan** specifies actions. Set objectives → assess current position → forecast conditions → compare alternatives and choose → implement and evaluate.
 
 - **Strategic and Tactical Plans**
-    - **Strategic plans** set broad directions and objectives for an organization.
-    - A **vision** describes a desired future for the organization.
-    - **Tactical plans** support strategic plans through more specific actions.
-    - **functional plans** describe actions within particular areas such as marketing or finance.
-    - **Why plan strategically** — focus priorities, allocate resources, prepare for change, coordinate across units, and give controlling a basis for measuring progress.
+    - **Strategic** plans set broad direction. **Vision** describes the desired future. **Tactical** plans specify supporting actions. **Functional** plans cover areas such as marketing or finance.
+    - **Why plan strategically?** Prioritize, allocate resources, prepare for change, coordinate units and set a basis for control.
 
 - **Operational Plans**
     - **Operational plans** guide day-to-day activities.
@@ -193,8 +143,7 @@
     - A **trigger point** signals when to activate the contingency plan.
 
 - **Scenario Planning**
-    - **Scenario planning** considers several possible future situations and their implications for decisions.
-    - Develop several plausible futures and test which decisions hold up across them.
+    - **Scenario planning** develops plausible futures and tests which decisions hold up across them.
 
 - **Goal Setting**
     - Goal setting gives people a clear target and can direct attention and effort toward desired results.
@@ -210,18 +159,11 @@
 
 # Chapter 9 Control Processes and Systems
 
-- **Importance of Controlling**
-    - **controlling** measures performance and takes action to support the achievement of objectives.
-
 - **Types of Controls**
-    - **Feedforward controls** address potential problems before work begins.
-    - **Concurrent controls** monitor and address problems while work is taking place.
-    - **Feedback controls** assess results after work is completed.
+    - **Feedforward** addresses potential issues before work. **Concurrent** monitors and corrects during work. **Feedback** assesses results after work.
 
 - **Internal and External Control**
-    - **self-control** relies on people directing their own behaviour.
-    - **bureaucratic control** uses rules, policies and formal supervision.
-    - **clan control** relies on shared values and expectations.
+    - **Self-control** means people regulate their own behaviour. **Bureaucratic control** uses formal rules and supervision. **Clan control** uses shared values and norms.
 
 - **Step 1—Establish Objectives and Standards**
     - **output standards** measure results such as quantity, quality or cost.
@@ -246,19 +188,11 @@
     - A **competitive advantage** is a strength that helps an organization outperform rivals.
     - A **sustainable competitive advantage** is an advantage that competitors find difficult to copy or overcome over time.
 
-- **Strategy and Strategic Intent**
-    - A **strategy** is a plan that sets long-term direction and guides the use of resources.
-
 - **Levels of Strategy**
-    - **corporate strategy** determines the businesses and activities in which an organization will compete.
-    - **Business strategy** determines how a business will compete in its chosen market.
-    - **Functional strategy** supports business strategy within a particular functional area.
+    - **Corporate** chooses which businesses to compete in. **Business** chooses how to compete. **Functional** supports business strategy within a function.
 
 - **Strategic Management Process**
-    - **strategic management** is the process of developing and implementing strategies.
-    - **strategic analysis** examines the organization and its environment.
-    - **strategy formulation** develops and selects a strategy.
-    - **strategy implementation** puts the chosen strategy into action.
+    - **Analysis** examines the organization and environment → **formulation** develops and selects strategy → **implementation** puts it into action.
     - ![Figure 10.2](images/figure-10-2.png)
 
 - **Analysis of Mission, Values, and Objectives**
@@ -277,16 +211,13 @@
     - **Drivers** — rivalry (many comparable competitors) · new entrants (low entry barriers) · substitutes (many viable alternatives) · supplier power (few suppliers) · buyer power (large buyers or low switching costs). Stronger forces generally squeeze margins.
 
 - **Portfolio Planning Model**
-    - The **BCG Matrix** classifies business units by market growth and relative market share to support portfolio decisions.
-    - **BCG axes** — market growth and relative market share. High/high = star (invest) · low growth/high share = cash cow (stability/modest growth) · high growth/low share = question mark (selectively invest or exit) · low/low = dog (retrench/divest).
+    - **BCG Matrix** · growth / relative market share. High/high = star (invest) · low/high = cash cow (stability/modest growth) · high/low = question mark (selectively invest or exit) · low/low = dog (retrench/divest).
 
 - **Retrenchment and Restructuring Strategies**
     - **divestiture** sells or disposes of part of a business.
 
 - **Global Strategies**
-    - A **globalization strategy** offers relatively standardized products and approaches across countries.
-    - A **multidomestic strategy** adapts products and operations to local markets.
-    - A **transnational strategy** seeks both global efficiency and local responsiveness.
+    - **Globalization** standardizes internationally. **Multidomestic** adapts to local markets. **Transnational** seeks global efficiency and local responsiveness.
 
 - **Competitive Strategies Model**
     - The competitive strategies model compares approaches based on cost, differentiation and the scope of the target market.
@@ -311,38 +242,19 @@
 
 # Chapter 11 Organization Structures
 
-- **What Is Organization Structure?**
-    - **organization structure** is the arrangement of tasks, reporting relationships and communication within an organization.
-
-- **Formal Structures**
-    - An **organization chart** shows formal positions and reporting relationships.
-    - **formal structure** is the official arrangement of jobs and authority.
-
 - **Functional Structures**
-    - **functional structures** group people by similar skills or work activities.
-    - **functional chimneys** are separate functional areas that may become isolated.
-    - The **functional silos problem** arises when departments focus on their own goals and fail to coordinate.
-    - **Choose when** — specialist expertise and scale matter and cross-unit demands are manageable.
-    - **Advantages** — economies of scale, depth of expertise, specialist development. **Disadvantages** — isolated goals, slow handoffs or escalations, weak end-to-end ownership.
-    - ![Figure 11.3](images/figure-11-3.png)
+    - **Functional** · groups by skills or work. Choose for expertise and scale when cross-unit demands are manageable.
+    - **Pros** · scale economies, deeper expertise, specialist development. **Cons** · silos/chimneys (isolated goals), slow handoffs, weak end-to-end ownership.
     - ![Figure 11.4](images/figure-11-4.png)
 
 - **Divisional Structures**
-    - A **divisional structure** groups activities around a product, location, customer or process.
-    - **Product structures** organize divisions around products or services.
-    - **Geographical structures** organize divisions around locations.
-    - **Customer structures** organize divisions around customer groups.
-    - A **work process** is a set of activities that produces a result.
-    - A **process structure** organizes work around such processes.
-    - **Choose when** — distinct products, markets, regions or processes need their own focus and accountability.
-    - **Advantages** — local responsiveness, coordination within divisions, clear responsibility. **Disadvantages** — duplicated staff and overhead, inconsistent standards, interdivisional rivalry or weak coordination.
-    - ![Figure 11.5](images/figure-11-5.png)
+    - **Divisional** · groups by product, location, customer, or process. Choose for local focus and accountability.
+    - **Pros** · local response, coordination within divisions, clear responsibility. **Cons** · duplicated staff/overhead, inconsistent standards, interdivision rivalry.
 
 - **Matrix Structures**
-    - A **matrix structure** combines functional and divisional or project reporting relationships.
-    - **Choose when** — projects need cross-functional coordination and scarce experts must be shared.
-    - **Advantages** — shared specialist capacity, cross-functional cooperation, redeployment flexibility, client responsiveness and project-level accountability.
-    - **Disadvantages** — two bosses can set conflicting priorities · managers compete over experts · meetings, negotiation and reporting create overhead.
+    - **Matrix** · dual functional and project/divisional reporting. Choose to share scarce experts across projects.
+    - **Pros** · shared specialists, cross-functional coordination, flexible redeployment, client response, project accountability.
+    - **Cons** · conflicting priorities from two bosses, resource disputes, coordination/reporting overhead.
     - ![Figure 11.6](images/figure-11-6.png)
 
 - **Team Structures**
@@ -362,9 +274,7 @@
     - A **virtual organization** uses technology and partnerships to coordinate work across boundaries.
 
 - **Mechanistic and Organic Designs**
-    - **mechanistic designs** emphasize formal rules, hierarchy and centralized decisions.
-    - **organic designs** use flexible roles, communication and decentralized decisions.
-    - **Fit** — stable and routine work favours mechanistic design. Uncertain, fast-changing work or innovation favours organic design.
+    - **Mechanistic** · formal rules, hierarchy, central authority for stable/routine work. **Organic** · flexible roles, open communication, decentralization for uncertain/innovative work.
     - ![Figure 11.10](images/figure-11-10.png)
 
 - **Trends in Organizational Designs**
@@ -398,7 +308,6 @@
     - ![Figure 12.8](images/figure-12-8.png)
 
 - **Resistance to Change**
-    - Resistance to change can arise from uncertainty, perceived losses or disagreement, and managers can address it through communication and involvement.
     - **Causes to diagnose** — threatened status or expertise · fear of job loss · uncertainty or lack of training · substantive concerns about quality.
     - **Checks** — benefits (visible advantage), compatibility (fits values/workflows), simplicity (easy to understand and use), trialability (small pilot with feedback).
     - **Education and communication** — explain and demonstrate.
@@ -420,10 +329,7 @@
     - **Referent power** comes from others’ admiration and identification with a person.
 
 - **Classic Leadership Styles**
-    - An **autocratic style** emphasizes leader authority and decisions.
-    - A **human relations style** emphasizes concern for people and relationships.
-    - A **laissez-faire style** gives people substantial freedom with little direction.
-    - A **democratic style** involves others in decisions while providing leadership.
+    - **Autocratic** decides by authority. **Human relations** emphasizes people. **Laissez-faire** gives freedom with little direction. **Democratic** leads with participation.
 
 - **Fiedler’s Contingency Model**
     - The **least-preferred co-worker scale** measures how a leader describes a person they found difficult to work with and is used in Fiedler’s model.
@@ -442,10 +348,8 @@
     - **Achievement-oriented** — set challenging goals when challenge is insufficient. **Participative** — seek input and use suggestions when motivation or buy-in is low or staff have relevant expertise.
 
 - **Leader-Participation Model**
-    - An **authority decision** is made by the leader.
-    - A **consultative decision** is made by the leader after seeking input.
-    - A **group or team decision** is made with group participation.
-    - **Vroom–Jago decision criteria** — who has the relevant information, whether others’ commitment is needed, and how much time is available.
+    - **Authority** · leader decides alone. **Consultative** · leader seeks input, then decides. **Group** · team participates in the decision.
+    - **Vroom–Jago** · who has the information, whose commitment is needed, and how much time is available?
     - ![Figure 14.8](images/figure-14-8.png)
 
 # Chapter 16 Motivation Theory and Practice
@@ -458,27 +362,20 @@
     - ![Figure 16.1](images/figure-16-1.png)
 
 - **ERG Theory**
-    - **Existence needs** concern physical and material well-being.
-    - **Relatedness needs** concern relationships with other people.
-    - **Growth needs** concern personal development and achievement.
-    - The **frustration-regression principle** says that difficulty satisfying a higher need can increase attention to a lower need.
+    - **Existence** (physical/material), **relatedness** (relationships), **growth** (development/achievement). **Frustration-regression** · blocked higher needs can refocus attention on lower needs.
 
 - **Expectancy Theory**
-    - Expectancy theory links motivation to beliefs that effort can produce performance, performance can produce outcomes, and those outcomes are valued.
-    - **Motivation = expectancy × instrumentality × valence.** Expectancy = effort → performance (train and resource) · instrumentality = performance → reward (honour a clear link) · valence = reward value (offer something the person wants).
+    - **Motivation = expectancy × instrumentality × valence.** Expectancy = effort → performance (train and resource) · instrumentality = performance → reward (honour the link) · valence = reward value (offer what the person wants).
 
 - **Goal-Setting Theory**
-    - Goal-setting theory proposes that specific and challenging goals can direct effort and improve performance when people are committed and receive feedback.
+    - Specific, challenging goals work with commitment and feedback.
 
 - **The Law of Effect**
     - The **law of effect** says that behaviour followed by a pleasant consequence is more likely to be repeated.
     - **operant conditioning** uses consequences to influence the frequency of behaviour.
 
 - **Reinforcement Strategies**
-    - **Positive reinforcement** adds a pleasant consequence after a behaviour.
-    - **Negative reinforcement** removes an unpleasant consequence after a desired behaviour.
-    - **Punishment** applies an unpleasant consequence to reduce behaviour.
-    - **Extinction** removes reinforcement so a behaviour becomes less frequent.
+    - **Positive reinforcement** adds a pleasant consequence. **Negative reinforcement** removes an unpleasant consequence after desired behaviour. **Punishment** adds an unpleasant consequence to reduce behaviour. **Extinction** removes reinforcement to reduce behaviour.
 
 - **Positive Reinforcement**
     - **shaping** reinforces successive steps toward a desired behaviour.
@@ -495,10 +392,7 @@
     - **Job Characteristics Model** — skill variety (mix tasks) · task identity (own an end-to-end deliverable) · task significance (show its impact) · autonomy (give discretion over methods) · feedback (show results promptly).
 
 - **Alternative Work Schedules**
-    - **flexible working hours** allow employees some choice over when they work.
-    - A **compressed workweek** fits normal hours into fewer working days.
-    - **Job sharing** divides one job between two or more people.
-    - **telecommuting** allows work away from the usual workplace using communication technology.
+    - **Flextime** offers choice of hours. **Compressed week** fits normal hours into fewer days. **Job sharing** splits one job. **Telecommuting** uses technology to work away from the usual workplace.
 
 # Chapter 17 Teams and Teamwork
 
@@ -519,9 +413,8 @@
     - **self-managing work teams** have responsibility for planning and managing much of their own work.
 
 - **Virtual Teams**
-    - **virtual teams** use communication technology to work together across distance.
-    - **distributed teams** have members located in different places.
-    - **Improve virtual cohesion** — use a shared platform with training, clear roles and deliverables, agreed channels and time-zone rules, brief agendas and follow-ups, and informal contact.
+    - **Distributed teams** work across locations. **Virtual teams** collaborate across distance using technology.
+    - **Virtual cohesion** · shared platform and training, clear roles and deliverables, channel/time-zone norms, agendas and follow-up, informal contact.
 
 - **Open-Systems Model of Team Effectiveness**
     - **Effective teams** — clear goals, results-oriented roles, competent members, collaboration, high standards, external support and principled leadership.
@@ -551,23 +444,11 @@
     - ![Figure 17.6](images/figure-17-6.png)
 
 - **Task and Maintenance Roles**
-    - **Task activities** help a team carry out its work and reach decisions.
-    - **maintenance activities** support relationships and effective participation.
-    - **distributed leadership** occurs when leadership contributions are shared among members.
-    - **disruptive activities** interfere with the team’s work or relationships.
+    - **Distributed leadership** shares leadership contributions. **Task** roles advance work and decisions. **Maintenance** roles support relationships and participation. **Disruptive** roles interfere.
     - ![Figure 17.7](images/figure-17-7.png)
 
 - **Communication Networks**
-    - A **decentralized communication network** allows information to flow among members without relying on one central person.
-    - A **centralized communication network** channels much communication through a central person.
-    - A **restricted communication network** limits who can communicate directly with whom.
-    - **Match network to task** — centralized routing can simplify routine coordination · decentralized exchange helps complex problem-solving and access to distributed expertise.
-
-- **Ways Teams Make Decisions**
-    - Teams can make decisions through methods ranging from a leader’s decision to majority vote or consensus.
-
-- **Advantages and Disadvantages of Team Decisions**
-    - Team decisions can draw on more information and perspectives, but they can also take longer and be affected by pressure to agree.
+    - **Centralized** routes through one person (routine coordination). **Decentralized** allows direct exchange (complex problems/distributed expertise). **Restricted** limits who communicates directly.
 
 - **Groupthink**
     - **groupthink** occurs when pressure for agreement discourages critical evaluation of alternatives.
@@ -575,5 +456,4 @@
 
 - **Creativity in Team Decision-Making**
     - **brainstorming** encourages people to generate ideas before evaluating them.
-    - The **nominal group technique** asks members to develop ideas individually before sharing and evaluating them in a structured process.
-    - **Nominal group technique** — generate ideas silently → share in turn → clarify without judging → rank or vote independently.
+    - **Nominal group technique** · generate silently → share in turn → clarify without judging → rank independently. Independent ideas and votes reduce conformity.
