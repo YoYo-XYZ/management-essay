@@ -27,12 +27,11 @@
 
 - **Managerial Roles and Activities**
     - Managers perform interpersonal, informational and decision-making roles as they work with people, handle information and address problems.
-    - **Activity cues** — contact across departments = liaison · scan the trade press = monitor · pass information internally = disseminator · bargain over terms = negotiator.
     - ![Figure 1.7](images/figure-1-7.png)
 
 - **Management Skills**
     - A **skill** is an ability to use knowledge effectively in performing a task.
-    - **Katz** — technical = methods and expertise · human = working with people · conceptual = seeing how parts of the organization fit. Technical skills matter more near the front line · conceptual skills matter more at the top · human skills matter throughout.
+    - **Katz’s three skills** — technical (methods and expertise), human (working with people), conceptual (seeing how the organization fits together). Technical skills matter most near the front line, conceptual skills at the top, and human skills at every level.
     - ![Figure 1.8](images/figure-1-8.png)
 
 - **Technical Skills**
@@ -62,12 +61,10 @@
     - **Theory X** assumes that people dislike work and need close direction and control.
     - **Theory Y** assumes that people can enjoy work and exercise self-direction when committed to objectives.
     - **self-fulfilling prophecies** occur when managers’ assumptions influence their behaviour in ways that encourage employees to confirm those assumptions.
-    - **Traditional assumption** — Theory X treats workers as reluctant to work or take responsibility without direction. Theory Y expects self-direction when people are committed and supported.
     - **Theory X in a case** — set specific targets and instructions · supervise and review results frequently · tie rewards or corrective consequences to performance.
 
 - **Quantitative Analysis and Tools**
     - **analytics** is the systematic analysis of data to solve problems and support informed decisions.
-    - **Application** — forecast demand or optimize staffing with data and a model, then compare predicted and actual results.
 
 - **Organizations as Systems**
     - A **system** is a collection of connected parts working together for a purpose.
@@ -80,11 +77,9 @@
 - **Quality Management**
     - **total quality management** makes quality a central concern throughout an organization.
     - **continuous improvement** involves ongoing efforts to improve work processes and results.
-    - **Application** — measure defects, find their causes, improve the process and remeasure. Use ISO certification when an external quality benchmark is relevant.
 
 - **Evidence-Based Management**
     - **evidence-based management** uses the best available evidence to inform management decisions.
-    - **Application** — test a proposed staffing or training change on a small scale · use measured outcomes and available research before scaling it.
 
 # Chapter 3 Ethics and Social Responsibility
 
@@ -111,7 +106,6 @@
     - An **ethical dilemma** is a situation in which a person must choose between alternatives that have ethical consequences.
     - **Why ethics matters** — protects people, sustains trust and reputation, and reduces regulatory and operational risk.
     - **Five typical dilemmas** — discrimination (unfair hiring or promotion) · sexual harassment (unwanted conduct) · conflicts of interest (private benefit vs duty) · product safety (cost or deadlines vs safe performance) · organizational resources (misusing company time, funds or assets).
-    - **Decision check** — establish facts and alternatives · identify who is affected · test legality, fairness and effects · decide and explain the choice.
 
 - **Influences on Ethical Decision-Making**
     - An **ethical framework** provides principles for judging and guiding decisions.
@@ -131,23 +125,21 @@
 
 - **Ethics Training**
     - **Ethics training** helps people recognize ethical issues and respond to them in their work.
-    - **Application** — practise realistic dilemmas, discuss consequences and rehearse escalation. Reinforce training through managers’ conduct and performance reviews.
 
 - **Codes of Ethical Conduct**
     - **codes of ethics** state the values and standards that should guide conduct in an organization.
-    - **Application** — state rules for safety, supplier standards and conflicts of interest, make reporting routes clear, and apply standards consistently.
 
 - **Whistleblower Protection**
     - A **whistleblower** reports unethical or illegal conduct by an organization or its members.
-    - **Barriers** — strict chain of command (bypassing a superior feels risky) · strong work-group identity (pressure to stay loyal or silent) · ambiguous priorities (unclear whether cost, loyalty or safety comes first). Retaliation fears can involve appraisals, bonuses or stalled promotion.
+    - **Barriers** — strict chain of command (bypassing a superior feels risky) · strong work-group identity (pressure to stay loyal or silent) · ambiguous priorities (unclear whether cost, loyalty or safety comes first).
     - **Safeguards** — confidential reporting, an independent escalation route, credible anti-retaliation protection, and timely follow-up.
 
 - **Stakeholder Management**
     - **Stakeholder power** is a stakeholder’s ability to influence the organization.
     - **Demand legitimacy** concerns whether a stakeholder’s claim is viewed as appropriate.
     - **Issue urgency** concerns how pressing a stakeholder’s claim is.
-    - **Primary stakeholders** — employees, customers, suppliers and owners/investors. Identify who is directly affected, what they need and how much power, legitimacy and urgency they have.
-    - **Why engage** — detect risks and trade-offs early, protect supply continuity and trust, clarify expectations and agree practical improvements with affected groups.
+    - **Primary stakeholders** — employees, customers, suppliers and owners/investors.
+    - **Why engage** — detect risks and trade-offs early, clarify expectations and agree practical improvements with affected groups.
 
 - **Social Responsibility, Sustainability, and the Triple Bottom Line**
     - **corporate social responsibility** is an organization’s obligation to consider the interests of its stakeholders and society.
@@ -163,7 +155,6 @@
     - The **shared value view of CSR** connects business success with social progress.
     - A **virtuous circle** can occur when social investment improves financial performance and enables further social investment.
     - **Case for CSR** — trust, risk reduction, stronger stakeholder relationships and shared value. **Case against** — costs, competing priorities and questions about managers’ remit.
-    - **Supplier response** — respect local context, define minimum labour and safety standards, verify with audits and worker feedback, agree corrective action and follow up.
 
 - **Evaluating Corporate Social Performance**
     - **social responsibility audits** assess an organization’s social performance.
@@ -199,11 +190,11 @@
 
 - **Contingency Planning**
     - **contingency planning** prepares alternative actions for events that may occur.
-    - **Contingency application** — identify a disruption, define its warning trigger, assign the response and owner.
+    - A **trigger point** signals when to activate the contingency plan.
 
 - **Scenario Planning**
     - **Scenario planning** considers several possible future situations and their implications for decisions.
-    - **Scenario application** — construct several plausible futures, test the plan against each, and identify robust actions and indicators that a scenario is emerging.
+    - Develop several plausible futures and test which decisions hold up across them.
 
 - **Goal Setting**
     - Goal setting gives people a clear target and can direct attention and effort toward desired results.
@@ -247,7 +238,7 @@
 
 - **Balanced Scorecards**
     - A **balanced scorecard** assesses performance using financial and nonfinancial measures connected to strategy.
-    - **Four perspectives** — financial (margin) · customer (satisfaction) · internal processes (cycle time or defects) · innovation and learning (skills or improvement). Set a strategic objective, measure and target for each.
+    - **Four perspectives** — financial (margin) · customer (satisfaction) · internal processes (cycle time or defects) · innovation and learning (skills or improvement).
 
 # Chapter 10 Strategy and Strategic Management
 
@@ -364,7 +355,7 @@
 - **Network Structures**
     - A **network structure** links a core organization with outside partners that perform selected activities.
     - **strategic alliances** are cooperative relationships between organizations pursuing shared objectives.
-    - **Advantages** — lower capital needs, flexible capacity and access to partner expertise. **Disadvantages** — supplier dependence, less direct control and greater coordination/quality risk. Keep core work in-house and specify partner standards and review.
+    - **Advantages** — lower capital needs, flexible capacity and access to partner expertise. **Disadvantages** — supplier dependence, less direct control and greater coordination/quality risk.
 
 - **Boundaryless Structures**
     - A **boundaryless organization** reduces barriers within the organization and between it and outside partners.
@@ -373,7 +364,7 @@
 - **Mechanistic and Organic Designs**
     - **mechanistic designs** emphasize formal rules, hierarchy and centralized decisions.
     - **organic designs** use flexible roles, communication and decentralized decisions.
-    - **Fit** — stable and routine work favours mechanistic design. Uncertain, fast-changing work or innovation favours organic design. Diagnose each division separately.
+    - **Fit** — stable and routine work favours mechanistic design. Uncertain, fast-changing work or innovation favours organic design.
     - ![Figure 11.10](images/figure-11-10.png)
 
 - **Trends in Organizational Designs**
@@ -387,7 +378,7 @@
     - **centralization** concentrates decision authority at higher levels.
     - **decentralization** distributes decision authority to lower levels.
     - **staff positions** provide specialist advice and support.
-    - **Design checklist** — division of labour, department grouping, chain of command, span of control, centralization and formalization. Say what to change and why.
+    - **Design checklist** — division of labour, department grouping, chain of command, span of control, centralization and formalization.
     - **Delegation** — assign responsibility → grant matching authority and resources → create accountability and review. Flatter structures speed communication but widen managers’ spans. Decentralization speeds local decisions but needs common controls.
 
 # Chapter 12 Organization Culture and Change
@@ -408,7 +399,7 @@
 
 - **Resistance to Change**
     - Resistance to change can arise from uncertainty, perceived losses or disagreement, and managers can address it through communication and involvement.
-    - **Causes to diagnose** — threatened status or expertise · fear of job loss · uncertainty or lack of training · substantive concerns about quality, privacy or risk. Link each reason to separate case evidence.
+    - **Causes to diagnose** — threatened status or expertise · fear of job loss · uncertainty or lack of training · substantive concerns about quality.
     - **Checks** — benefits (visible advantage), compatibility (fits values/workflows), simplicity (easy to understand and use), trialability (small pilot with feedback).
     - **Education and communication** — explain and demonstrate.
     - **Participation and involvement** — co-design.
@@ -416,7 +407,6 @@
     - **Negotiation and agreement** — exchange or commitments.
     - **Manipulation and co-optation** — bring influential resisters into support roles.
     - **Explicit or implicit coercion** — mandate or consequences.
-    - **Fit the method** — support anxiety or skill gaps · involve people when buy-in or local expertise matters · negotiate specific losses. Respect any exam constraint excluding coercion.
 
 # Chapter 14 Leading and Leadership Development
 
@@ -443,7 +433,7 @@
 
 - **Hersey-Blanchard Situational Leadership Model**
     - The Hersey-Blanchard model adjusts leader direction and support to the readiness of followers for a task.
-    - **Check readiness for this task** — ability, willingness and confidence. Unable/unwilling → telling · unable/willing → selling · able/unwilling or insecure → participating · able/willing → delegating.
+    - **Task readiness** — unable/unwilling → telling · unable/willing → selling · able/unwilling or insecure → participating · able/willing → delegating.
     - ![Figure 14.6](images/figure-14-6.png)
 
 - **House’s Path–Goal Leadership Theory**
@@ -455,7 +445,7 @@
     - An **authority decision** is made by the leader.
     - A **consultative decision** is made by the leader after seeking input.
     - A **group or team decision** is made with group participation.
-    - **Decision check** — assess who has information, whether commitment matters, and time pressure. Authority fits sufficient leader expertise, likely acceptance or tight time. Consult when others have useful input and the leader retains the decision. Use group choice when information and commitment are shared and time allows.
+    - **Vroom–Jago decision criteria** — who has the relevant information, whether others’ commitment is needed, and how much time is available.
     - ![Figure 14.8](images/figure-14-8.png)
 
 # Chapter 16 Motivation Theory and Practice
@@ -502,7 +492,7 @@
 - **Job Enrichment**
     - **job enrichment** redesigns work to provide greater responsibility, challenge and opportunities for achievement.
     - **Redesign methods** — combine tasks, form natural units of work, establish client relationships, delegate planning or control (vertical loading), and open feedback channels.
-    - **Job Characteristics Model** — skill variety (mix tasks) · task identity (own an end-to-end deliverable) · task significance (show its impact) · autonomy (give discretion over methods) · feedback (show results promptly). Diagnose each dimension and propose a redesign.
+    - **Job Characteristics Model** — skill variety (mix tasks) · task identity (own an end-to-end deliverable) · task significance (show its impact) · autonomy (give discretion over methods) · feedback (show results promptly).
 
 - **Alternative Work Schedules**
     - **flexible working hours** allow employees some choice over when they work.
@@ -531,7 +521,7 @@
 - **Virtual Teams**
     - **virtual teams** use communication technology to work together across distance.
     - **distributed teams** have members located in different places.
-    - **Improve virtual cohesion** — use a shared platform with training, clear roles and deliverables, agreed channels and time-zone rules, brief agendas and follow-ups, and informal contact. Invite quieter members and keep meetings purposeful.
+    - **Improve virtual cohesion** — use a shared platform with training, clear roles and deliverables, agreed channels and time-zone rules, brief agendas and follow-ups, and informal contact.
 
 - **Open-Systems Model of Team Effectiveness**
     - **Effective teams** — clear goals, results-oriented roles, competent members, collaboration, high standards, external support and principled leadership.
@@ -539,16 +529,16 @@
 
 - **Team Inputs**
     - **Team diversity** describes differences in members’ backgrounds, experiences and perspectives.
-    - **Membership** — skills, values, personalities and diversity. Fill skill gaps and include affected groups.
-    - **Resources and setting** — data, time, tools, rewards, support and authority. Resolve access and resource gaps early.
-    - **Nature of task** — clarity and complexity. Define deliverables, responsibilities, interfaces and milestones.
-    - **Team size** — balance representation and expertise against coordination overhead. Use a core team and consult specialists if needed.
+    - **Membership** — skills, values, personalities and diversity.
+    - **Resources and setting** — data, time, tools, rewards, support and authority.
+    - **Nature of task** — clarity and complexity.
+    - **Team size** — balance representation and expertise against coordination overhead.
 
 - **Stages of Team Development**
     - **Team process** is how team members interact and work together to accomplish their tasks.
     - **Forming** — orientation and testing. **Storming** — disagreement over tasks or roles. **Norming** — agreed rules and coordination. **Performing** — focused delivery. **Adjourning** — finish and disengage in temporary teams.
-    - **Stage diagnosis** — use behaviour, not elapsed time. New members or responsibilities can take a performing group back into storming. Rebuild agreement on roles and ways of working.
-    - **Process gains** — share expertise, generate ideas, coordinate. **Process losses** — silos, loafing, unresolved conflict or groupthink. Pair each diagnosed loss with a remedy, e.g. shared data, named owners or structured dissent.
+    - New members or responsibilities can take a performing group back into storming.
+    - **Process gains** — share expertise, generate ideas, coordinate. **Process losses** — silos, loafing, unresolved conflict or groupthink.
     - ![Figure 17.4](images/figure-17-4.png)
 
 - **Team Outcomes**
@@ -571,7 +561,7 @@
     - A **decentralized communication network** allows information to flow among members without relying on one central person.
     - A **centralized communication network** channels much communication through a central person.
     - A **restricted communication network** limits who can communicate directly with whom.
-    - **Match network to task** — centralized routing can simplify routine coordination · decentralized exchange helps complex problem-solving and access to distributed expertise. Check who needs to hear from whom.
+    - **Match network to task** — centralized routing can simplify routine coordination · decentralized exchange helps complex problem-solving and access to distributed expertise.
 
 - **Ways Teams Make Decisions**
     - Teams can make decisions through methods ranging from a leader’s decision to majority vote or consensus.
@@ -581,9 +571,9 @@
 
 - **Groupthink**
     - **groupthink** occurs when pressure for agreement discourages critical evaluation of alternatives.
-    - **Warning signs** — pressure on dissenters, self-censorship, assumed unanimity and dismissal of contrary evidence. Invite dissent, test alternatives independently and consult outsiders where useful.
+    - **Warning signs** — pressure on dissenters, self-censorship, assumed unanimity and dismissal of contrary evidence.
 
 - **Creativity in Team Decision-Making**
     - **brainstorming** encourages people to generate ideas before evaluating them.
     - The **nominal group technique** asks members to develop ideas individually before sharing and evaluating them in a structured process.
-    - **Nominal group technique** — generate ideas silently → share in turn → clarify without judging → rank or vote independently. Equal turns and private ranking limit conformity.
+    - **Nominal group technique** — generate ideas silently → share in turn → clarify without judging → rank or vote independently.
