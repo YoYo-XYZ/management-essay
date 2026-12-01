@@ -27,9 +27,11 @@
 
 - **Managerial Roles and Activities**
     - Managers perform interpersonal, informational and decision-making roles as they work with people, handle information and address problems.
+    - ![Figure 1.7](images/figure-1-7.png)
 
 - **Management Skills**
     - A **skill** is an ability to use knowledge effectively in performing a task.
+    - ![Figure 1.8](images/figure-1-8.png)
 
 - **Technical Skills**
     - Technical skills are the ability to apply specialized knowledge and methods to a particular task.
@@ -90,6 +92,7 @@
     - **Distributive justice** concerns the fairness of outcomes.
     - **Interactional justice** concerns respectful and fair interpersonal treatment.
     - **Commutative justice** concerns fairness in exchanges and transactions.
+    - ![Figure 3.1](images/figure-3-1.png)
 
 - **Cultural Issues in Ethical Behaviour**
     - **cultural relativism** judges behaviour according to the values of the local culture.
@@ -102,6 +105,7 @@
 - **Influences on Ethical Decision-Making**
     - An **ethical framework** provides principles for judging and guiding decisions.
     - **ethics intensity** is the extent to which a situation is perceived as an important ethical challenge.
+    - ![Figure 3.5](images/figure-3-5.png)
 
 - **Rationalizations for Unethical Behaviour**
     - People may rationalize unethical behaviour by claiming it is acceptable, helps the organization, will not be discovered or will be protected by others.
@@ -110,6 +114,7 @@
     - **Immoral managers** knowingly act against ethical principles.
     - **Amoral managers** do not give ethical implications sufficient consideration.
     - **Moral managers** deliberately apply ethical principles in their decisions.
+    - ![Figure 3.6](images/figure-3-6.png)
 
 - **Ethics Training**
     - **Ethics training** helps people recognize ethical issues and respond to them in their work.
@@ -144,6 +149,7 @@
     - A **defensive strategy** does the minimum required by law.
     - An **accommodative strategy** accepts social responsibilities and responds to expectations.
     - A **proactive strategy** anticipates social concerns and acts on them.
+    - ![Figure 3.8](images/figure-3-8.png)
 
 - **Corporate Governance**
     - **Corporate governance** is the oversight of management by a board of directors.
@@ -232,6 +238,7 @@
     - **strategic analysis** examines the organization and its environment.
     - **strategy formulation** develops and selects a strategy.
     - **strategy implementation** puts the chosen strategy into action.
+    - ![Figure 10.2](images/figure-10-2.png)
 
 - **Analysis of Mission, Values, and Objectives**
     - A **mission** states an organization’s purpose.
@@ -290,6 +297,8 @@
     - **functional structures** group people by similar skills or work activities.
     - **functional chimneys** are separate functional areas that may become isolated.
     - The **functional silos problem** arises when departments focus on their own goals and fail to coordinate.
+    - ![Figure 11.3](images/figure-11-3.png)
+    - ![Figure 11.4](images/figure-11-4.png)
 
 - **Divisional Structures**
     - A **divisional structure** groups activities around a product, location, customer or process.
@@ -298,14 +307,17 @@
     - **Customer structures** organize divisions around customer groups.
     - A **work process** is a set of activities that produces a result.
     - A **process structure** organizes work around such processes.
+    - ![Figure 11.5](images/figure-11-5.png)
 
 - **Matrix Structures**
     - A **matrix structure** combines functional and divisional or project reporting relationships.
+    - ![Figure 11.6](images/figure-11-6.png)
 
 - **Team Structures**
     - **team structures** organize work around teams.
     - **cross-functional teams** bring together people from different functional areas.
     - **project teams** work together on a specific project.
+    - ![Figure 11.7](images/figure-11-7.png)
 
 - **Network Structures**
     - A **network structure** links a core organization with outside partners that perform selected activities.
@@ -318,6 +330,7 @@
 - **Mechanistic and Organic Designs**
     - **mechanistic designs** emphasize formal rules, hierarchy and centralized decisions.
     - **organic designs** use flexible roles, communication and decentralized decisions.
+    - ![Figure 11.10](images/figure-11-10.png)
 
 - **Trends in Organizational Designs**
     - The **chain of command** shows who reports to whom.
@@ -345,6 +358,7 @@
     - A **force-coercion strategy** uses authority, rewards or penalties to bring about change.
     - A **rational persuasion strategy** uses information and reasoning to convince people to change.
     - A **shared power strategy** involves people in developing and implementing change.
+    - ![Figure 12.8](images/figure-12-8.png)
 
 - **Resistance to Change**
     - Resistance to change can arise from uncertainty, perceived losses or disagreement, and managers can address it through communication and involvement.
@@ -371,6 +385,7 @@
 
 - **Hersey-Blanchard Situational Leadership Model**
     - The Hersey-Blanchard model adjusts leader direction and support to the readiness of followers for a task.
+    - ![Figure 14.6](images/figure-14-6.png)
 
 - **House’s Path–Goal Leadership Theory**
     - **substitutes for leadership** are features of people, tasks or the organization that can reduce the need for particular leader behaviours.
@@ -379,6 +394,7 @@
     - An **authority decision** is made by the leader.
     - A **consultative decision** is made by the leader after seeking input.
     - A **group or team decision** is made with group participation.
+    - ![Figure 14.8](images/figure-14-8.png)
 
 # Chapter 16 Motivation Theory and Practice
 
@@ -387,6 +403,7 @@
     - **higher-order needs** concern social relationships, esteem and self-actualization.
     - The **deficit principle** says that an unmet need motivates behaviour.
     - The **progression principle** says higher needs become important as lower needs are satisfied.
+    - ![Figure 16.1](images/figure-16-1.png)
 
 - **ERG Theory**
     - **Existence needs** concern physical and material well-being.
@@ -455,16 +472,19 @@
 
 - **Stages of Team Development**
     - **Team process** is how team members interact and work together to accomplish their tasks.
+    - ![Figure 17.4](images/figure-17-4.png)
 
 - **Norms and Cohesiveness**
     - A **norm** is a shared expectation about behaviour.
     - **cohesiveness** is the strength of members’ attraction to and commitment to the team.
+    - ![Figure 17.6](images/figure-17-6.png)
 
 - **Task and Maintenance Roles**
     - **Task activities** help a team carry out its work and reach decisions.
     - **maintenance activities** support relationships and effective participation.
     - **distributed leadership** occurs when leadership contributions are shared among members.
     - **disruptive activities** interfere with the team’s work or relationships.
+    - ![Figure 17.7](images/figure-17-7.png)
 
 - **Communication Networks**
     - A **decentralized communication network** allows information to flow among members without relying on one central person.
