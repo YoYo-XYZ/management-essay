@@ -1,459 +1,127 @@
-# Lecture map
+# ENG3003 exam cheat sheet
 
 # Chapter 1 Management Today
 
-- **Diversity**
-    - **Workforce diversity** means differences among employees. **Prejudice** is a group-based attitude. **Discrimination** is group-based unfair treatment. **Glass ceiling effect** is an invisible barrier to advancement.
-
-- **Organizational Performance**
-    - **Productivity** compares output quantity/quality with resource use. **Effectiveness** means meeting goals. **Efficiency** means using resources well.
-
-- **Functions of Management**
-    - **Plan** objectives and actions. **Organize** people and resources. **Lead** people toward goals. **Control** by measuring results and correcting deviations.
-
-- **Managerial Roles and Activities**
-    - Managers perform interpersonal, informational and decision-making roles as they work with people, handle information and address problems.
-    - ![Figure 1.7](images/figure-1-7.png)
-
-- **Management Skills**
-    - **Katz’s three skills** — technical (methods and expertise), human (working with people), conceptual (seeing how the organization fits together). Technical skills matter most near the front line, conceptual skills at the top, and human skills at every level.
-    - ![Figure 1.8](images/figure-1-8.png)
-
-- **Human and Interpersonal Skills**
-    - **emotional intelligence** is the ability to understand and manage emotions in yourself and in relationships with others.
-
-- **Critical-Thinking Skills**
-    - Critical-thinking skills help managers analyse information, identify problems and make reasoned decisions.
-
-# Chapter 2 Management Learning Past to Present
-
-- **Scientific Management**
-    - **scientific management** uses systematic study to find more efficient ways of doing work.
-
-- **Bureaucratic Organization**
-    - **Weber** · division of labour, authority hierarchy, formal rules, impersonality, merit-based appointment/promotion. Predictable in routine work, rigid when adapting.
-
-- **Maslow’s Theory of Human Needs**
-    - A **need** is a physiological or psychological requirement. See Ch. 16 for the hierarchy and its two principles.
-
-- **McGregor’s Theory X and Theory Y**
-    - **Theory X** assumes that people dislike work and need close direction and control.
-    - **Theory Y** assumes that people can enjoy work and exercise self-direction when committed to objectives.
-    - **self-fulfilling prophecies** occur when managers’ assumptions influence their behaviour in ways that encourage employees to confirm those assumptions.
-    - **Theory X in a case** — set specific targets and instructions · supervise and review results frequently · tie rewards or corrective consequences to performance.
-
-- **Quantitative Analysis and Tools**
-    - **analytics** is the systematic analysis of data to solve problems and support informed decisions.
-
-- **Organizations as Systems**
-    - **System** · linked parts with a shared purpose. **Subsystems** · smaller systems within it. **Open systems** exchange resources and information with their environment.
-
-- **Contingency Thinking**
-    - **contingency thinking** holds that the best management approach depends on the situation.
-
-- **Quality Management**
-    - **Total quality management** makes quality organization-wide. **Continuous improvement** keeps improving processes and results.
-
-- **Evidence-Based Management**
-    - **evidence-based management** uses the best available evidence to inform management decisions.
-
-# Chapter 3 Ethics and Social Responsibility
-
-- **Laws and Values as Influences on Ethical Behaviour**
-    - **values** are beliefs about what is important and desirable.
-
-- **Alternative Views of Ethics**
-    - **Utilitarian** · greatest good for the greatest number. **Individualism** · long-term self-interest.
-    - **Moral rights** · respect basic rights. **Justice** · fair treatment.
-    - **Justice types** · procedural (process), distributive (outcomes), interactional (interpersonal conduct), commutative (exchanges).
-    - ![Figure 3.1](images/figure-3-1.png)
-
-- **Cultural Issues in Ethical Behaviour**
-    - **cultural relativism** judges behaviour according to the values of the local culture.
-    - **moral absolutism** applies the same moral standards across situations and cultures.
-    - **ethical imperialism** imposes one culture’s ethical standards on people in another culture.
-
-- **Ethical Dilemmas**
-    - An **ethical dilemma** is a situation in which a person must choose between alternatives that have ethical consequences.
-    - **Why ethics matters** — protects people, sustains trust and reputation, and reduces regulatory and operational risk.
-    - **Five typical dilemmas** — discrimination (unfair hiring or promotion) · sexual harassment (unwanted conduct) · conflicts of interest (private benefit vs duty) · product safety (cost or deadlines vs safe performance) · organizational resources (misusing company time, funds or assets).
-
-- **Influences on Ethical Decision-Making**
-    - An **ethical framework** provides principles for judging and guiding decisions.
-    - **ethics intensity** is the extent to which a situation is perceived as an important ethical challenge.
-    - **Influences** — individual moral development, issue intensity, organizational culture, and external laws, norms and pressures.
-    - **Kohlberg in practice** — pre-conventional (rewards and penalties) → link compliance to consequences · conventional (expectations and rules) → reinforce codes and peer norms · post-conventional (principles) → protect principled dissent and escalation.
-    - ![Figure 3.5](images/figure-3-5.png)
-
-- **Rationalizations for Unethical Behaviour**
-    - People may rationalize unethical behaviour by claiming it is acceptable, helps the organization, will not be discovered or will be protected by others.
-
-- **Moral Management**
-    - **Immoral** managers knowingly breach ethics. **Amoral** managers give ethics insufficient thought. **Moral** managers deliberately apply ethical principles.
-
-- **Ethics Training**
-    - **Ethics training** helps people recognize ethical issues and respond to them in their work.
-
-- **Codes of Ethical Conduct**
-    - **codes of ethics** state the values and standards that should guide conduct in an organization.
-
-- **Whistleblower Protection**
-    - A **whistleblower** reports unethical or illegal conduct by an organization or its members.
-    - **Barriers** — strict chain of command (bypassing a superior feels risky) · strong work-group identity (pressure to stay loyal or silent) · ambiguous priorities (unclear whether cost, loyalty or safety comes first).
-    - **Safeguards** — confidential reporting, an independent escalation route, credible anti-retaliation protection, and timely follow-up.
-
-- **Stakeholder Management**
-    - **Power** (influence), **legitimacy** (validity of claim), **urgency** (time pressure). Primary stakeholders include employees, customers, suppliers and owners.
-    - Engage to identify risks and trade-offs, clarify expectations and agree improvements.
-
-- **Social Responsibility, Sustainability, and the Triple Bottom Line**
-    - **CSR** is the duty to consider stakeholder and societal interests. **Stewardship** protects stakeholder interests. **Sustainability** meets present needs while protecting future generations.
-    - **Triple bottom line** · people (social), planet (environmental), profit (financial).
-    - **ESG** · environmental (emissions/resources), social (labour, safety, suppliers), governance (oversight, accountability, anti-corruption).
-
-- **Perspectives on Corporate Social Responsibility**
-    - The **classical view of CSR** emphasizes maximizing profits within the law.
-    - The **socio-economic view of CSR** argues that businesses also have responsibilities to society.
-    - The **shared value view of CSR** connects business success with social progress.
-    - A **virtuous circle** can occur when social investment improves financial performance and enables further social investment.
-    - **Case for CSR** — trust, risk reduction, stronger stakeholder relationships and shared value. **Case against** — costs, competing priorities and questions about managers’ remit.
-
-- **Evaluating Corporate Social Performance**
-    - **Social responsibility audits** assess social performance. **Obstructionist** resists responsibility. **Defensive** meets legal minimum. **Accommodative** responds to expectations. **Proactive** anticipates and acts.
-    - ![Figure 3.8](images/figure-3-8.png)
-
-- **Corporate Governance**
-    - **Corporate governance** is the oversight of management by a board of directors.
-    - **ethics self-governance** involves organizations taking responsibility for monitoring and improving their own ethical conduct.
-
-# Chapter 8 Planning Processes and Techniques
-
-- **The Planning Process**
-    - **Objectives** specify results. A **plan** specifies actions. Set objectives → assess current position → forecast conditions → compare alternatives and choose → implement and evaluate.
-
-- **Strategic and Tactical Plans**
-    - **Strategic** plans set broad direction. **Vision** describes the desired future. **Tactical** plans specify supporting actions. **Functional** plans cover areas such as marketing or finance.
-    - **Why plan strategically?** Prioritize, allocate resources, prepare for change, coordinate units and set a basis for control.
-
-- **Operational Plans**
-    - **Operational plans** guide day-to-day activities.
-
-- **Contingency Planning**
-    - **contingency planning** prepares alternative actions for events that may occur.
-    - A **trigger point** signals when to activate the contingency plan.
-
-- **Scenario Planning**
-    - **Scenario planning** develops plausible futures and tests which decisions hold up across them.
-
-- **Goal Setting**
-    - Goal setting gives people a clear target and can direct attention and effort toward desired results.
-    - **SMART** — specific, measurable, attainable, relevant and timely.
-
-- **Goal Alignment**
-    - A **hierarchy of objectives** links individual and team objectives to broader organizational objectives.
-    - **Management by Objectives (MBO)** — jointly plan objectives, standards and actions → member acts with leader support → jointly review results, discuss and renew. Cascade organization goals to team and individual goals.
-    - **MBO benefit** — participation builds commitment, aligned goals coordinate work, and review enables feedback. **Misuse** — rigid or conflicting targets and overemphasis on easy metrics at the expense of quality.
-
-- **Participation and Involvement**
-    - **Participatory planning** involves people who will be affected by or responsible for a plan in developing it.
-
-# Chapter 9 Control Processes and Systems
-
-- **Types of Controls**
-    - **Feedforward** addresses potential issues before work. **Concurrent** monitors and corrects during work. **Feedback** assesses results after work.
-
-- **Internal and External Control**
-    - **Self-control** means people regulate their own behaviour. **Bureaucratic control** uses formal rules and supervision. **Clan control** uses shared values and norms.
-
-- **Step 1—Establish Objectives and Standards**
-    - **output standards** measure results such as quantity, quality or cost.
-    - **input standards** measure the resources and efforts used in work.
-
-- **Step 2—Measure Actual Performance**
-    - Managers collect information about actual performance so it can be compared with established standards.
-
-- **Step 3—Compare Results with Objectives and Standards**
-    - The **control equation** compares actual performance with the desired standard to identify any difference.
-
-- **Step 4—Take Corrective Action**
-    - **Management by exception** directs attention to significant differences between actual and desired performance.
-
-- **Balanced Scorecards**
-    - A **balanced scorecard** assesses performance using financial and nonfinancial measures connected to strategy.
-    - **Four perspectives** — financial (margin) · customer (satisfaction) · internal processes (cycle time or defects) · innovation and learning (skills or improvement).
-
-# Chapter 10 Strategy and Strategic Management
-
-- **Competitive Advantage**
-    - A **competitive advantage** is a strength that helps an organization outperform rivals.
-    - A **sustainable competitive advantage** is an advantage that competitors find difficult to copy or overcome over time.
-
-- **Levels of Strategy**
-    - **Corporate** chooses which businesses to compete in. **Business** chooses how to compete. **Functional** supports business strategy within a function.
-
-- **Strategic Management Process**
-    - **Analysis** examines the organization and environment → **formulation** develops and selects strategy → **implementation** puts it into action.
-    - ![Figure 10.2](images/figure-10-2.png)
-
-- **Analysis of Mission, Values, and Objectives**
-    - A **mission** states an organization’s purpose.
-    - **stakeholders** are people or groups affected by or able to influence the organization.
-    - **Core values** are fundamental beliefs that guide decisions and behaviour.
-    - **operating objectives** identify specific results the organization seeks.
-    - **Good mission** — states why the organization exists, whom it serves and what needs/products/services it addresses. Use it to choose priorities and screen strategic options.
-
-- **SWOT Analysis of Organization and Environment**
-    - **SWOT analysis** assesses strengths, weaknesses, opportunities and threats.
-    - **core competencies** are capabilities that an organization performs especially well and can use to create advantage.
-
-- **Five Forces Analysis of Industry Attractiveness**
-    - Five forces analysis examines industry competition, potential entrants, substitutes, supplier power and buyer power.
-    - **Drivers** — rivalry (many comparable competitors) · new entrants (low entry barriers) · substitutes (many viable alternatives) · supplier power (few suppliers) · buyer power (large buyers or low switching costs). Stronger forces generally squeeze margins.
-
-- **Portfolio Planning Model**
-    - **BCG Matrix** · growth / relative market share. High/high = star (invest) · low/high = cash cow (stability/modest growth) · high/low = question mark (selectively invest or exit) · low/low = dog (retrench/divest).
-
-- **Retrenchment and Restructuring Strategies**
-    - **divestiture** sells or disposes of part of a business.
-
-- **Global Strategies**
-    - **Globalization** standardizes internationally. **Multidomestic** adapts to local markets. **Transnational** seeks global efficiency and local responsiveness.
-
-- **Competitive Strategies Model**
-    - The competitive strategies model compares approaches based on cost, differentiation and the scope of the target market.
-    - ![Figure 10.7](images/figure-10-7.png)
-
-- **Differentiation Strategy**
-    - A **differentiation strategy** seeks advantage by offering features that customers value as distinctive.
-
-- **Cost Leadership Strategy**
-    - A **cost leadership strategy** seeks advantage by producing at a lower cost than competitors.
-
-- **Focus Strategy**
-    - A **focus strategy** concentrates on a particular market segment.
-    - A **focused differentiation strategy** offers distinctive value to a narrow segment.
-    - **focused cost leadership** seeks low costs within a narrow segment.
-
-- **Management Practices and Systems**
-    - The **lack-of-participation error** occurs when people responsible for implementation are excluded from developing the strategy.
-
-- **Strategic Control and Corporate Governance**
-    - **strategic control** monitors strategic implementation and results and supports corrective action.
+- **Mintzberg**
+  - **Interpersonal** · figurehead (ceremonies), leader (coach staff), liaison (build contacts).
+  - **Informational** · monitor (seek news), disseminator (share internally), spokesperson (speak externally).
+  - **Decisional** · entrepreneur (start improvements), disturbance handler (resolve crises), resource allocator (assign funds or people), negotiator (bargain).
+- **Katz** · Technical = methods and expertise (most at front line). Human = work with people (all levels). Conceptual = see the whole organization and its environment (most at top).
+- **POLC** · Plan goals/actions → organize people/resources → lead people → control results and correct gaps.
+- **Glass ceiling** · Hidden barrier to promotion despite qualifications, often due to bias or exclusion from networks.
+
+# Chapter 2 Management Learning
+
+- **Behavioural HR** · People seek social ties and fulfilment and respond to group pressures. **Classical** management assumes rational workers.
+- **Theory X** · Assumes people dislike work and avoid responsibility. Set explicit targets, supervise/check frequently, tie rewards and consequences to results.
+- **Theory Y** · Work can be natural. Committed people can self-direct and take responsibility. Involve them, delegate and give feedback. X/Y assumptions can become self-fulfilling. Maslow → Ch. 16.
+- **Five modern approaches**
+  - **Quantitative analysis** · Use models/data to decide (forecast demand, optimize staffing).
+  - **Open systems** · Trace inputs → transformation → outputs → feedback. Consider suppliers, customers and interdependence between units.
+  - **Contingency thinking** · Match methods to task, people and environment.
+  - **Total quality management (TQM)** · Everyone owns quality. Track defects and continuously improve processes.
+  - **Evidence-based management** · Use best available evidence, test proposals and review results.
+- **Weber's bureaucracy** · Specialization, hierarchy, formal rules, impersonality, merit-based hiring/promotion. Consistency and predictability can come at the cost of flexibility and initiative.
+
+# Chapter 3 Ethics & Social Responsibility
+
+- **Four tests of a decision**
+  - **Utilitarian** · Weigh harms and benefits for all affected. Which option does most overall good?
+  - **Individualism** · Which option serves long-term self-interest? Weigh future trust, liability and reputation against immediate gains.
+  - **Moral rights** · Does it protect basic rights such as safety, privacy and consent?
+  - **Justice** · Is it fair? Procedural = rules/process. Distributive = outcomes. Interactional = treatment. Commutative = fairness in exchanges.
+- **Moral management** · Immoral = knowingly violates ethics. Amoral = overlooks ethics. Moral = actively applies principles. Rationalizations include “everyone does it,” “helps the firm,” “won't be found out,” and “the firm will protect me.”
+- **Kohlberg** · Pre-conventional (avoid punishment/seek rewards) → clear consequences. Conventional (peer approval/rules) → reinforce codes and peer norms. Post-conventional (social contract/universal principles) → protect principled dissent.
+- **Whistleblowing** · Reporting misconduct. **Barriers** · Strict chain of command (boss controls rewards), group loyalty (pressure to stay silent), ambiguous priorities (mixed safety/cost signals). Provide confidential, independent channels and protect against retaliation.
+- **Maintain standards** · Rehearse dilemmas in training, model ethical judgment, set codes with concrete rules, investigate reports and follow up. Ethics protects people, trust and reputation and reduces regulatory risk.
+- **Common dilemmas** · Discrimination (biased hiring), sexual harassment (unwanted conduct), conflicts of interest (personal gain vs duty), product safety (cost vs public risk), misuse of assets (time/funds). **Influences** · Moral development, issue intensity, culture and external pressures.
+- **CSR views** · Classical = profits within law. Socioeconomic = responsibility to wider society. Shared value = business and social gains together. CSR builds trust and cuts risk, but costs resources.
+- **CSR strategies** · Obstructionist = resist/deny and prioritize economics. Defensive = meet economic and legal duties. Accommodative = also meet ethical obligations. Proactive = lead voluntarily across economic, legal, ethical and discretionary duties. Apply to suppliers with standards, audits and corrective plans.
+- **Primary stakeholders** · Employees, customers, suppliers and owners. Prioritize by power (influence), legitimacy (valid claim), urgency (time sensitivity). Engage to surface risk, reconcile expectations and agree action.
+- **Sustainability** · Meet current needs while protecting future generations. **Triple bottom line** = people, planet, profit. **ESG** = environmental (emissions/resources), social (labour/safety), governance (oversight/accountability).
+- **Culture** · Relativism follows local norms. Absolutism applies universal standards. Imperialism imposes home standards abroad.
+
+# Chapter 8 Planning & Techniques
+
+- **Planning** · Set objectives → assess current position → forecast → compare options and choose → implement/review. Strategic planning sets direction, allocates resources, aligns units and sets a basis for control.
+- **Management by Objectives (MBO)** · Jointly agree goals, measures and actions → carry out with leader support → jointly review, feed back and renew. Cascade goals from organization to team to individual. Participation improves commitment. Rigid or conflicting targets can reward quantity at quality's expense.
+- **SMART** · Specific, measurable, attainable, relevant, timely.
+- **Contingency** · Set backup actions and trigger points. **Scenario planning** tests decisions against several plausible futures.
+
+# Chapter 9 Control Processes & Systems
+
+- **Control cycle** · Set standards (inputs or outputs) → measure actuals → compare actual with target → correct significant gaps (management by exception).
+- **Feedforward** before work (verify inputs). **Concurrent** during work (monitor/correct). **Feedback** after work (review output and adjust). **Self-control** uses trained staff's own judgment.
+- **Balanced Scorecard** · Translate strategy into measures across financial (margin), customer (satisfaction), internal processes (defects/cycle time), and innovation/learning (skills). Assign targets and review deviations.
+
+# Chapter 10 Strategic Management
+
+- **Process** · Analyse mission, values, objectives and internal/external environment → formulate and choose strategy → implement with people, resources and systems → measure, correct and adapt.
+- **Mission** · Why we exist, whom we serve and what we provide. Use it to screen options and set priorities. **SWOT** · Internal strengths/weaknesses and external opportunities/threats.
+- **Levels** · Corporate decides where to compete, business how to compete, functional how units support it.
+- **Porter strategies** · Broad market = cost leadership (low cost) or differentiation (distinct value). Narrow market = focused low cost or focused differentiation.
+- **Five Forces** · Rivalry (many similar competitors), entrants (low barriers), substitutes (viable alternatives), supplier power (few suppliers), buyer power (few large buyers/easy switching). Strong forces squeeze margins.
+- **BCG** · Market growth / relative share. High/high star (invest), low/high cash cow (stability/modest growth), high/low question mark (invest selectively or exit), low/low dog (retrench/divest).
+- **Global strategies** · Globalization standardizes. Multidomestic adapts locally. Transnational combines global efficiency with local responsiveness.
 
 # Chapter 11 Organization Structures
 
-- **Functional Structures**
-    - **Functional** · groups by skills or work. Choose for expertise and scale when cross-unit demands are manageable.
-    - **Pros** · scale economies, deeper expertise, specialist development. **Cons** · silos/chimneys (isolated goals), slow handoffs, weak end-to-end ownership.
-    - ![Figure 11.4](images/figure-11-4.png)
+- **Functional** · Group by specialty. Fits routine work with limited need for cross-unit coordination. **Pros** · scale economies, specialist depth, career development. **Cons** · silos (unit goals dominate), slow handoffs, no clear owner for end-to-end results.
+- **Divisional** · Group by product, region, customer or process. Fits distinct markets/outputs. **Pros** · local responsiveness, coordination within divisions, clear outcome ownership. **Cons** · duplicated specialists/overhead, inconsistent standards, interdivision rivalry.
+- **Matrix** · Staff report to functional and project/divisional leads. Fits interdependent work that shares scarce experts. **Pros** · shared specialists, cross-functional coordination, flexible redeployment, client responsiveness, project accountability. **Cons** · two bosses' conflicting priorities, resource disputes, extra reporting/coordination.
+- **Horizontal matrix setup** · Put specialists in cross-functional teams with a project lead and shared client outcomes. Clarify project vs functional authority, agree staffing commitments and shared KPIs, define handoffs/escalation.
+- **Mechanistic** · Stable, routine work → specialized tasks, formal rules, hierarchy, centralized decisions and vertical communication. **Organic** · Uncertain, innovative work → flexible roles, fewer rules, decentralization and lateral teamwork. Judge each unit's work and environment separately.
+- **Six design elements** · Specialization (divide tasks), grouping (department basis), chain of command (reporting lines), span (direct reports per manager), centralization (where decisions sit), formalization (written rules).
+- **Delegation** · Assign responsibility → grant matching authority/resources → establish accountability and review. Flatter = fewer layers, wider spans. Decentralize for faster local decisions under shared controls.
+- **Network/virtual structure** · Core firm coordinates external partners via technology. **Gains** · Lower capital needs, flexible capacity, specialist access. **Risks** · Partner dependence, weaker control, quality and handoff problems.
 
-- **Divisional Structures**
-    - **Divisional** · groups by product, location, customer, or process. Choose for local focus and accountability.
-    - **Pros** · local response, coordination within divisions, clear responsibility. **Cons** · duplicated staff/overhead, inconsistent standards, interdivision rivalry.
+# Chapter 12 Culture & Change
 
-- **Matrix Structures**
-    - **Matrix** · dual functional and project/divisional reporting. Choose to share scarce experts across projects.
-    - **Pros** · shared specialists, cross-functional coordination, flexible redeployment, client response, project accountability.
-    - **Cons** · conflicting priorities from two bosses, resource disputes, coordination/reporting overhead.
-    - ![Figure 11.6](images/figure-11-6.png)
+- **Resistance causes** · Threat to expertise/status or control, fear of job loss, uncertainty/low confidence without training, overload or timing, credible quality/privacy concerns. Tie each reason to different case evidence.
+- **Four checks** · Benefits (visible advantage), compatibility (values/workflows), simplicity (easy to understand/use), trialability (small pilot with feedback).
+- **Six responses**
+  - **Education/communication** · Explain why, show evidence and demonstrate.
+  - **Participation/involvement** · Let affected staff help design and test.
+  - **Facilitation/support** · Provide training, coaching, counselling or transition time.
+  - **Negotiation/agreement** · Trade commitments or incentives for support.
+  - **Manipulation/co-optation** · Selectively frame information or give key resisters influential roles.
+  - **Explicit/implicit coercion** · Mandate with stated or implied consequences.
+- **Change strategies** · Force-coercion uses authority/rewards/penalties (fast, often temporary). Rational persuasion uses evidence (convince). Shared power co-designs change (slower, stronger commitment).
 
-- **Team Structures**
-    - **team structures** organize work around teams.
-    - **cross-functional teams** bring together people from different functional areas.
-    - **project teams** work together on a specific project.
-    - **Horizontal matrix setup** — staff cross-functional teams, name a project lead and shared outcomes, specify project vs functional decision rights, agree capacity and shared measures, then set handoff and escalation rules.
-    - ![Figure 11.7](images/figure-11-7.png)
+# Chapter 14 Leadership & Development
 
-- **Network Structures**
-    - A **network structure** links a core organization with outside partners that perform selected activities.
-    - **strategic alliances** are cooperative relationships between organizations pursuing shared objectives.
-    - **Advantages** — lower capital needs, flexible capacity and access to partner expertise. **Disadvantages** — supplier dependence, less direct control and greater coordination/quality risk.
+- **Power** · Position = legitimate (role), reward, coercive. Personal = expert (skill), referent (respect). Authority enables compliance. Credibility builds commitment.
+- **Classic styles** · Autocratic = leader decides/directs. Democratic = involves staff in decisions. Human relations = people first. Laissez-faire = little direction or support.
+- **Hersey-Blanchard** · Match direction and support to ability, willingness and confidence for this task. **Telling** (unable/unwilling) = direct closely. **Selling** (unable/willing) = explain, guide and encourage. **Participating** (able/insecure or unwilling) = share decisions and support. **Delegating** (able/willing) = hand over decisions.
+- **House path-goal** · Clear obstacles to a valued goal. **Directive** for ambiguity (clarify steps). **Supportive** for stress/low confidence (encourage). **Achievement-oriented** for low challenge (stretch goals). **Participative** for low buy-in or relevant staff expertise (seek and use input).
+- **Vroom-Jago** · Who has information? Need buy-in? Time pressure? **Authority** = leader decides with own info or facts from staff. **Consultative** = ask individuals or group, then leader decides. **Group** = decide together. Use authority for urgency and likely acceptance, group if expertise is dispersed, buy-in critical and time ample.
+- **Fiedler** · Least-preferred co-worker (LPC) score ≤64 = task style, ≥73 = relationship style. Assess relations (trust), task structure (clarity), position power (reward/punish). **High control** = good relations plus either structured work or strong power. **Low control** = poor relations + unstructured work. Task style fits high/low control, relationship style fits the middle.
 
-- **Boundaryless Structures**
-    - A **boundaryless organization** reduces barriers within the organization and between it and outside partners.
-    - A **virtual organization** uses technology and partnerships to coordinate work across boundaries.
+# Chapter 16 Motivation Theory & Practice
 
-- **Mechanistic and Organic Designs**
-    - **Mechanistic** · formal rules, hierarchy, central authority for stable/routine work. **Organic** · flexible roles, open communication, decentralization for uncertain/innovative work.
-    - ![Figure 11.10](images/figure-11-10.png)
+- **Maslow** · Physiological (pay/basic conditions) → safety (security) → social (belonging) → esteem (recognition) → self-actualization (growth/challenge). **Deficit** · Unmet needs motivate. **Progression** · Higher needs matter as lower needs are met.
+- **Expectancy** · Motivation = E × I × V. Expectancy = effort → performance (training/resources). Instrumentality = performance → reward (credible link). Valence = value of reward (personalize).
+- **Goal-setting** · Specific, challenging goals work with commitment and feedback.
+- **Reinforcement** · Increase behaviour by adding a reward (positive) or removing an aversive condition (negative). Reduce behaviour via penalty (punishment) or withdrawal of reinforcement (extinction). Link rewards to behaviour and give promptly.
+- **Job Characteristics Model** · Enrich work with skill variety (mix tasks), task identity (whole deliverable), task significance (show impact), autonomy (choice of methods), feedback (clear results).
+- **Alternative schedules** · Flextime (choose hours), compressed week (same hours, fewer days), job sharing (split a role), telecommuting (work remotely).
 
-- **Trends in Organizational Designs**
-    - The **chain of command** shows who reports to whom.
-    - The **span of control** is the number of people reporting to a manager.
-    - **tall structures** have more management levels.
-    - **flat structures** have fewer management levels.
-    - **delegation** gives another person responsibility and authority for a task.
-    - The **authority-and-responsibility principle** requires authority to match assigned responsibilities.
-    - **empowerment** gives people greater ability and discretion to act.
-    - **centralization** concentrates decision authority at higher levels.
-    - **decentralization** distributes decision authority to lower levels.
-    - **staff positions** provide specialist advice and support.
-    - **Design checklist** — division of labour, department grouping, chain of command, span of control, centralization and formalization.
-    - **Delegation** — assign responsibility → grant matching authority and resources → create accountability and review. Flatter structures speed communication but widen managers’ spans. Decentralization speeds local decisions but needs common controls.
+# Chapter 17 Teams & Teamwork
 
-# Chapter 12 Organization Culture and Change
-
-- **Understanding Organizational Cultures**
-    - **strong organizational cultures** have widely shared values that strongly influence behaviour.
-
-- **Values and the Core Culture of Organizations**
-    - **core culture** consists of the underlying values and beliefs of an organization.
-    - **core values** are central beliefs about what matters.
-    - **value-based management** uses shared values to guide decisions and conduct.
-
-- **Change Strategies**
-    - A **force-coercion strategy** uses authority, rewards or penalties to bring about change.
-    - A **rational persuasion strategy** uses information and reasoning to convince people to change.
-    - A **shared power strategy** involves people in developing and implementing change.
-    - ![Figure 12.8](images/figure-12-8.png)
-
-- **Resistance to Change**
-    - **Causes to diagnose** — threatened status or expertise · fear of job loss · uncertainty or lack of training · substantive concerns about quality.
-    - **Checks** — benefits (visible advantage), compatibility (fits values/workflows), simplicity (easy to understand and use), trialability (small pilot with feedback).
-    - **Education and communication** — explain and demonstrate.
-    - **Participation and involvement** — co-design.
-    - **Facilitation and support** — training, coaching or time.
-    - **Negotiation and agreement** — exchange or commitments.
-    - **Manipulation and co-optation** — bring influential resisters into support roles.
-    - **Explicit or implicit coercion** — mandate or consequences.
-
-# Chapter 14 Leading and Leadership Development
-
-- **Leadership and Power**
-    - **Power** is the ability to influence another person’s behaviour.
-    - **reward power** comes from the ability to provide valued rewards.
-    - **Coercive power** comes from the ability to impose penalties.
-    - **Legitimate power** comes from a formal position of authority.
-    - **Expert power** comes from valued knowledge or skills.
-    - **Information and networking power** comes from access to useful information and relationships.
-    - **Referent power** comes from others’ admiration and identification with a person.
-
-- **Classic Leadership Styles**
-    - **Autocratic** decides by authority. **Human relations** emphasizes people. **Laissez-faire** gives freedom with little direction. **Democratic** leads with participation.
-
-- **Fiedler’s Contingency Model**
-    - The **least-preferred co-worker scale** measures how a leader describes a person they found difficult to work with and is used in Fiedler’s model.
-    - **LPC** — low = task-oriented (≤64) · high = relationship-oriented (≥73). Diagnose leader–member relations (good/poor), task structure (high/low), and position power (strong/weak).
-    - **Fit** — task-oriented at very favourable or very unfavourable extremes, relationship-oriented in moderately favourable situations. Fit the leader to the situation or change the situation.
-    - ![Figure 14.5](images/figure-14-5.png)
-
-- **Hersey-Blanchard Situational Leadership Model**
-    - The Hersey-Blanchard model adjusts leader direction and support to the readiness of followers for a task.
-    - **Task readiness** — unable/unwilling → telling · unable/willing → selling · able/unwilling or insecure → participating · able/willing → delegating.
-    - ![Figure 14.6](images/figure-14-6.png)
-
-- **House’s Path–Goal Leadership Theory**
-    - **substitutes for leadership** are features of people, tasks or the organization that can reduce the need for particular leader behaviours.
-    - **Directive** — clarify work and standards when tasks are ambiguous. **Supportive** — show concern and build confidence when stress or low confidence is the obstacle.
-    - **Achievement-oriented** — set challenging goals when challenge is insufficient. **Participative** — seek input and use suggestions when motivation or buy-in is low or staff have relevant expertise.
-
-- **Leader-Participation Model**
-    - **Authority** · leader decides alone. **Consultative** · leader seeks input, then decides. **Group** · team participates in the decision.
-    - **Vroom–Jago** · who has the information, whose commitment is needed, and how much time is available?
-    - ![Figure 14.8](images/figure-14-8.png)
-
-# Chapter 16 Motivation Theory and Practice
-
-- **Hierarchy of Needs Theory**
-    - **lower-order needs** concern basic physical and safety requirements.
-    - **higher-order needs** concern social relationships, esteem and self-actualization.
-    - The **deficit principle** says that an unmet need motivates behaviour.
-    - The **progression principle** says higher needs become important as lower needs are satisfied.
-    - ![Figure 16.1](images/figure-16-1.png)
-
-- **ERG Theory**
-    - **Existence** (physical/material), **relatedness** (relationships), **growth** (development/achievement). **Frustration-regression** · blocked higher needs can refocus attention on lower needs.
-
-- **Expectancy Theory**
-    - **Motivation = expectancy × instrumentality × valence.** Expectancy = effort → performance (train and resource) · instrumentality = performance → reward (honour the link) · valence = reward value (offer what the person wants).
-
-- **Goal-Setting Theory**
-    - Specific, challenging goals work with commitment and feedback.
-
-- **The Law of Effect**
-    - The **law of effect** says that behaviour followed by a pleasant consequence is more likely to be repeated.
-    - **operant conditioning** uses consequences to influence the frequency of behaviour.
-
-- **Reinforcement Strategies**
-    - **Positive reinforcement** adds a pleasant consequence. **Negative reinforcement** removes an unpleasant consequence after desired behaviour. **Punishment** adds an unpleasant consequence to reduce behaviour. **Extinction** removes reinforcement to reduce behaviour.
-
-- **Positive Reinforcement**
-    - **shaping** reinforces successive steps toward a desired behaviour.
-    - The **law of contingent reinforcement** links the reward to the desired behaviour.
-    - The **law of immediate reinforcement** calls for reinforcement soon after the behaviour.
-
-- **Job Simplification**
-    - **job rotation** moves people between tasks or jobs.
-    - **job enlargement** adds tasks to a job at a similar level of responsibility.
-
-- **Job Enrichment**
-    - **job enrichment** redesigns work to provide greater responsibility, challenge and opportunities for achievement.
-    - **Redesign methods** — combine tasks, form natural units of work, establish client relationships, delegate planning or control (vertical loading), and open feedback channels.
-    - **Job Characteristics Model** — skill variety (mix tasks) · task identity (own an end-to-end deliverable) · task significance (show its impact) · autonomy (give discretion over methods) · feedback (show results promptly).
-
-- **Alternative Work Schedules**
-    - **Flextime** offers choice of hours. **Compressed week** fits normal hours into fewer days. **Job sharing** splits one job. **Telecommuting** uses technology to work away from the usual workplace.
-
-# Chapter 17 Teams and Teamwork
-
-- **Teamwork Pros**
-    - **synergy** occurs when a team achieves more together than its members could achieve separately.
-
-- **Teamwork Cons**
-    - **social loafing** occurs when a person contributes less effort in a group than they would working alone.
-
-- **Committees, Project Teams, and Task Forces**
-    - **task forces** address a particular problem or assignment, often temporarily.
-
-- **Cross-Functional Teams**
-    - **cross-functional teams** include people from different functional areas.
-    - The **functional chimneys problem** arises when departments work in isolation and do not coordinate well.
-
-- **Self-Managing Teams**
-    - **self-managing work teams** have responsibility for planning and managing much of their own work.
-
-- **Virtual Teams**
-    - **Distributed teams** work across locations. **Virtual teams** collaborate across distance using technology.
-    - **Virtual cohesion** · shared platform and training, clear roles and deliverables, channel/time-zone norms, agendas and follow-up, informal contact.
-
-- **Open-Systems Model of Team Effectiveness**
-    - **Effective teams** — clear goals, results-oriented roles, competent members, collaboration, high standards, external support and principled leadership.
-    - **Open-systems model** — inputs → team process → outcomes, with feedback to inputs and process. Team effectiveness = quality of inputs + process gains − process losses.
-
-- **Team Inputs**
-    - **Team diversity** describes differences in members’ backgrounds, experiences and perspectives.
-    - **Membership** — skills, values, personalities and diversity.
-    - **Resources and setting** — data, time, tools, rewards, support and authority.
-    - **Nature of task** — clarity and complexity.
-    - **Team size** — balance representation and expertise against coordination overhead.
-
-- **Stages of Team Development**
-    - **Team process** is how team members interact and work together to accomplish their tasks.
-    - **Forming** — orientation and testing. **Storming** — disagreement over tasks or roles. **Norming** — agreed rules and coordination. **Performing** — focused delivery. **Adjourning** — finish and disengage in temporary teams.
-    - New members or responsibilities can take a performing group back into storming.
-    - **Process gains** — share expertise, generate ideas, coordinate. **Process losses** — silos, loafing, unresolved conflict or groupthink.
-    - ![Figure 17.4](images/figure-17-4.png)
-
-- **Team Outcomes**
-    - **Outcomes** — task performance (quality, speed or safety vs targets) · member satisfaction (feedback on participation, workload and support) · future viability (ability and willingness to work together again).
-
-- **Norms and Cohesiveness**
-    - A **norm** is a shared expectation about behaviour.
-    - **cohesiveness** is the strength of members’ attraction to and commitment to the team.
-    - **Build positive norms** — model desired conduct · reward it · review results and give feedback · recruit and orient for it · hold improvement meetings and agree standards jointly. High cohesion amplifies the existing norm, including a low-performance one.
-    - ![Figure 17.6](images/figure-17-6.png)
-
-- **Task and Maintenance Roles**
-    - **Distributed leadership** shares leadership contributions. **Task** roles advance work and decisions. **Maintenance** roles support relationships and participation. **Disruptive** roles interfere.
-    - ![Figure 17.7](images/figure-17-7.png)
-
-- **Communication Networks**
-    - **Centralized** routes through one person (routine coordination). **Decentralized** allows direct exchange (complex problems/distributed expertise). **Restricted** limits who communicates directly.
-
-- **Groupthink**
-    - **groupthink** occurs when pressure for agreement discourages critical evaluation of alternatives.
-    - **Warning signs** — pressure on dissenters, self-censorship, assumed unanimity and dismissal of contrary evidence.
-
-- **Creativity in Team Decision-Making**
-    - **brainstorming** encourages people to generate ideas before evaluating them.
-    - **Nominal group technique** · generate silently → share in turn → clarify without judging → rank independently. Independent ideas and votes reduce conformity.
+- **Effective team traits** · Clear goals, results-oriented roles, skilled members, collaboration, high standards, external support and principled leadership.
+- **Open-systems model** · Inputs → process → outcomes. Use outcome feedback to adjust inputs and process. **Effectiveness = input quality + process gains − process losses.**
+- **Four inputs**
+  - **Membership** · Balance skills, values, personalities and perspectives. Include relevant frontline staff.
+  - **Resources & setting** · Secure time, data, tools, authority and sponsor support.
+  - **Nature of task** · Check clarity and complexity. Define scope and deliverables. Split complex work into parts.
+  - **Team size** · Cover the expertise needed. Keep the core small and consult others to limit coordination.
+- **Process gains** · Pool expertise, share information and coordinate (synergy).
+- **Losses and fixes** · Loafing → name owners and track progress. Silos → share data and agree handoffs. Conflict → clarify roles and resolve early. Groupthink → invite dissent and use nominal group technique.
+- **Outcomes** · **Task performance** (compare quality, speed or safety to baseline and target), **member satisfaction** (survey workload, participation, support), **future viability** (can and will work together again).
+- **Team stages** · Forming (orient) → storming (conflict) → norming (shared roles/rules) → performing (deliver). Temporary teams then adjourn. New members can restart storming.
+- **Norms & cohesion** · Cohesion amplifies norms. High cohesion + low standards = worst performance. Weaker cohesion can weaken harmful norms. Model and agree standards, recruit/onboard for them, reward and give feedback.
+- **Virtual teams** · Use one shared platform, train/support users, set channel and time-zone norms, clarify roles/deliverables, share agendas, encourage informal contact and quieter voices.
+- **Distributed leadership** · Any member can lead through task roles (initiate, inform, summarize) or maintenance roles (encourage, harmonize, invite input). This moves work forward and builds cohesion.
+- **Groupthink** · Pressure for agreement suppresses criticism. Signs include self-censorship, assumed unanimity and pressure on dissenters.
+- **Nominal group technique** · Write ideas silently → share in turn → clarify → rank/vote independently to reduce conformity.
+- **Communication networks** · Centralized = one hub for routine work. Decentralized = direct exchange for complex work. Restricted = only certain links.
