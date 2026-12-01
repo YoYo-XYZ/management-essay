@@ -13,7 +13,7 @@
 # Chapter 2 Management Learning
 
 - **Behavioural HR.** People seek belonging and fulfilment and respond to group pressures. Classical management assumes rational workers.
-- **Theory X.** Managers assume employees avoid work and responsibility. They set explicit targets, supervise closely, and link rewards and penalties to performance.
+- **Theory X.** Managers assume employees avoid work and responsibility. They set clear targets, supervise closely, and link rewards and penalties to performance.
 - **Theory Y.** Managers assume people committed to their goals can direct their own work. Give staff responsibility and feedback to build initiative. Close supervision can lead staff to wait for orders. Either assumption can become self-fulfilling.
 - **Five modern approaches**
   - **Quantitative analysis** uses data and models to compare choices, such as staffing levels against forecast demand.
@@ -21,7 +21,7 @@
   - **Contingency thinking** matches the method to the task, people and environment.
   - **Total quality management (TQM)** makes quality everyone's job. Track defects and improve the process continually.
   - **Evidence-based management** uses the best available evidence to choose an action, then checks the results.
-- **Weber's bureaucracy.** Specialized roles, a hierarchy, formal rules, impartial treatment and hiring on merit improve consistency. Rigid rules can slow decisions and limit initiative.
+- **Weber's bureaucracy.** Specialized roles, a hierarchy, formal rules, fair treatment and hiring on merit improve consistency. Rigid rules can slow decisions and limit initiative.
 
 # Chapter 3 Ethics & Social Responsibility
 
@@ -31,14 +31,14 @@
   - **Moral rights.** Check whether the choice respects each person's basic rights, including safety, privacy and informed consent.
   - **Justice.** Check whether procedures are fair (**procedural**), costs and benefits are fairly shared (**distributive**), people are treated respectfully (**interactional**), and exchanges are fair (**commutative**).
 - **Moral management.** An immoral manager knowingly violates standards. An amoral manager overlooks ethics. A moral manager uses ethical principles to decide. Watch for excuses such as “everyone does it,” “it helps the firm,” “no one will find out,” and “the firm will protect me.”
-- **Kohlberg.** People at the **pre-conventional** level respond to rewards and penalties, so make consequences clear. At the **conventional** level they seek approval and follow rules, so reinforce professional norms. At the **post-conventional** level they reason from rights and principles, so protect principled dissent.
+- **Kohlberg.** People at the **pre-conventional** level respond to rewards and penalties, so make consequences clear. At the **conventional** level they seek approval and follow rules, so reinforce professional norms. At the **post-conventional** level they reason from rights and principles, so protect principled disagreement.
 - **Whistleblowing** is reporting misconduct. Offer a confidential, independent channel and protect reporters from retaliation.
 - **Barriers to reporting.** Hierarchy makes bypassing a boss risky. Group loyalty pressures people to stay silent. Mixed signals about safety and cost make priorities unclear.
-- **Maintain standards.** Practise dilemmas in training, model good judgment, set clear rules, and investigate and follow up on reports. This protects people, trust and reputation and reduces regulatory risk.
+- **Maintain standards.** Practise dilemmas in training, show good judgment, set clear rules, and investigate and follow up on reports. This protects people, trust and reputation and reduces regulatory risk.
 - **Common dilemmas** include biased hiring, sexual harassment, conflicts of interest, unsafe products and misuse of assets. Responses depend on moral development, the seriousness of the issue, company culture and outside pressures.
-- **CSR views.** The classical view seeks profits within the law. The socioeconomic view also recognizes duties to society. Shared value pursues business and social gains together. Weigh trust and lower risk against the costs.
-- **CSR strategies.** Obstructionist firms resist social demands and focus on profit. Defensive firms meet economic and legal duties. Accommodative firms also meet ethical duties. Proactive firms go further by voluntarily leading social initiatives. For suppliers, set standards, audit performance and agree on fixes.
-- **Primary stakeholders** include employees, customers, suppliers and owners. Prioritize who has influence (**power**), a valid claim (**legitimacy**) and a pressing need (**urgency**). Ask them about risks and agree on action.
+- **CSR views.** The classical view seeks profits within the law. The socioeconomic view also recognizes duties to society. Shared value seeks business and social gains together. Weigh trust and lower risk against the costs.
+- **CSR strategies.** Obstructionist firms resist social demands and focus on profit. Defensive firms meet economic and legal duties. Accommodative firms also meet ethical duties. Proactive firms go further by willingly leading social initiatives. For suppliers, set standards, audit performance and agree on fixes.
+- **Primary stakeholders** include employees, customers, suppliers and owners. Prioritize who has influence (**power**), a valid claim (**legitimacy**) and a urgent need (**urgency**). Ask them about risks and agree on action.
 - **Sustainability** means meeting today's needs while protecting future generations. **Triple bottom line** measures people, planet and profit. **ESG** covers environmental impact, social issues such as labour and safety, and governance such as board oversight. Check suppliers' emissions, working conditions and accountability for violations.
 - **Cultural norms.** Relativism follows local norms, absolutism applies universal standards, and imperialism imposes home standards abroad.
 
@@ -62,7 +62,7 @@
 - **SWOT** separates internal strengths and weaknesses from external opportunities and threats. Use a strength to act on an opportunity or reduce a threat.
 - **Levels.** Corporate strategy chooses markets, business strategy decides how to compete, and functional strategy determines how departments support it.
 - **Porter strategies.** Win on lower cost or distinctive value. Cost leadership and differentiation target a broad market. A focus strategy applies either approach to one niche.
-- **Five Forces.** Profits are squeezed when rivalry is intense, entry is easy, good substitutes exist, suppliers have few rivals, or large buyers can switch easily. Identify the strongest pressure and explain how it affects margins.
+- **Five Forces.** Profits are squeezed when rivalry is strong, entry is easy, good substitutes exist, suppliers have few rivals, or large buyers can switch easily. Identify the strongest pressure and explain how it affects margins.
 - **BCG.** Compare market growth and relative share, in that order. Invest in stars (high, high). Keep cash cows (low, high) stable and use their cash to fund growth. Invest selectively in question marks (high, low) or exit. Retrench or sell dogs (low, low).
 - **Global strategies.** Globalization standardizes across countries. Multidomestic strategy adapts to each market. A transnational strategy combines global efficiency with local responsiveness.
 
@@ -79,7 +79,7 @@
 
 # Chapter 12 Culture & Change
 
-- **Resistance causes.** People may fear losing expertise, status, control or their jobs. Poor timing, overload or lack of training can lower confidence. Concerns about quality or privacy can be valid. For example, an audit tool can threaten professional judgment and raise separate concerns about client data. Give distinct evidence for each cause. Check whether a reported risk points to a real flaw in the proposed change.
+- **Resistance causes.** People may fear losing expertise, status, control or their jobs. Poor timing, overload or lack of training can lower confidence. Concerns about quality or privacy can be valid. For example, an audit tool can threaten professional judgment and raise separate concerns about client data. Give separate evidence for each cause. Check whether a reported risk points to a real flaw in the proposed change.
 - **Four checks.** Do staff see a clear **benefit**? Does it fit values and workflows (**compatibility**)? Is it easy to understand and use (**simplicity**)? Can they try it in a pilot and give feedback (**trialability**)? A pilot tests whether the tool improves work before wider use.
 - **Six responses**
   - **Education and communication** address confusion. Explain why the change is needed and demonstrate it.
@@ -94,7 +94,7 @@
 
 - **Power.** Position gives legitimate authority and the ability to reward or punish. Personal power comes from expertise or others' respect. Authority can secure compliance, while credibility builds commitment.
 - **Classic styles.** Autocratic leaders decide alone. Democratic leaders involve staff. Human-relations leaders prioritize people. Laissez-faire leaders give little direction or support.
-- **Hersey-Blanchard.** Assess ability and willingness for the specific task. Use **telling** when workers lack both. Use **selling** to explain and encourage willing staff who lack skill. Use **participating** with capable but hesitant staff, and **delegating** when they are capable and willing.
+- **Hersey-Blanchard.** Assess ability and willingness for the specific task. Use **telling** when workers lack both. Use **selling** to explain and encourage willing staff who lack skill. Use **participating** with capable but unsure staff, and **delegating** when they are capable and willing.
 - **House path-goal.** Remove what blocks good work. Be **directive** when tasks are unclear, **supportive** under stress or low confidence, **achievement-oriented** when the task lacks challenge, and **participative** when staff have expertise or need a say.
 - **Vroom-Jago.** Ask who has the information, whose acceptance matters, and how much time is available. In an **authority decision**, the leader decides alone or after collecting facts. Use it when the leader has enough information and a quick decision is likely to be accepted. In **consultation**, staff advise and the leader decides. Use a **group decision** when expertise is shared, staff support is essential and time allows.
 - **Fiedler.** A least-preferred co-worker (LPC) score ≤64 indicates a task focus and ≥73 a relationship focus. Assess trust, how structured the task is, and the leader's formal power. **High control** needs good relations plus either a structured task or strong power. **Low control** means poor relations and an unstructured task. Task-focused leaders suit high or low control. Relationship-focused leaders suit the middle.
@@ -104,9 +104,9 @@
 - **Maslow.** Needs progress from physiological (pay for basics) to safety (security), social (belonging), esteem (recognition) and self-actualization (growth). Unmet needs motivate (**deficit**). Higher needs matter more as lower ones are met (**progression**).
 - **Expectancy theory.** Motivation = E × I × V. **Expectancy** is belief that effort improves performance. Build it with training and tools. **Instrumentality** is belief that performance earns a reward. Deliver rewards as promised. **Valence** is how much the person values that reward.
 - **Goal-setting.** Set specific, challenging goals and build commitment. Give feedback so people can adjust their work.
-- **Reinforcement.** Increase behaviour by adding a reward (**positive**) or removing discomfort (**negative**). Give rewards promptly for specific actions.
-- **Reducing behaviour.** Impose a penalty (**punishment**) or stop reinforcing the behaviour (**extinction**).
-- **Job Characteristics Model.** Mix tasks (**skill variety**), let staff own a whole deliverable (**identity**) and show who benefits (**significance**). Let staff choose methods (**autonomy**) and see their results (**feedback**).
+- **Reinforcement.** Increase behaviour by adding a reward (**positive**) or removing discomfort (**negative**). Give rewards quickly for specific actions.
+- **Reducing behaviour.** Apply a penalty (**punishment**) or stop reinforcing the behaviour (**extinction**).
+- **Job Characteristics Model.** Mix tasks (**skill variety**), let staff own a whole assignment (**identity**) and show who benefits (**significance**). Let staff choose methods (**autonomy**) and see their results (**feedback**).
 - **Alternative schedules.** Flextime lets workers choose hours. A compressed week fits the same hours into fewer days. Job sharing divides a role. Telecommuting lets staff work remotely.
 
 # Chapter 17 Teams & Teamwork
@@ -127,5 +127,5 @@
 - **Virtual teams.** Use a shared platform and train people on it. Set time-zone and channel norms. Clarify roles, share agendas, build informal contact and make room for quieter members.
 - **Distributed leadership.** Any member can lead. **Task roles** move work forward by starting a discussion or summarizing decisions. **Maintenance roles** keep the team working well by encouraging participation or resolving tension.
 - **Groupthink** occurs when pressure to agree silences criticism. Look for self-censorship, assumed unanimity and pressure on dissenters.
-- **Nominal group technique.** Members write ideas silently, share in turn, clarify and rank or vote independently. This reduces pressure to conform.
+- **Nominal group technique.** Members write ideas silently, share in turn, clarify and rank or vote independently. This reduces pressure to agree.
 - **Communication networks.** In routine work, **centralized** networks route messages through a hub. For complex work, **decentralized** networks let members talk directly. **Restricted** networks limit who can contact whom.
